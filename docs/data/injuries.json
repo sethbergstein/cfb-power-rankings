@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "rating_week": 12,
-  "fetched_at": "2026-11-20T19:52:10+00:00",
+  "fetched_at": "2026-11-21T18:59:55+00:00",
   "teams": {
     "Florida": {
       "points": 0.5,
@@ -51,14 +51,14 @@
       ]
     },
     "Oregon": {
-      "points": 1.4,
+      "points": 1.3,
       "players": [
         {
           "team": "Oregon",
           "player": "Jordon Davison",
           "position": "RB",
           "status": "out",
-          "points": 1.17,
+          "points": 1.0,
           "conference": "B10"
         },
         {
@@ -66,20 +66,20 @@
           "player": "Dante Moore",
           "position": "QB",
           "status": "out",
-          "points": 0.23,
+          "points": 0.3,
           "conference": "B10"
         }
       ]
     },
     "Michigan State": {
-      "points": 3.92,
+      "points": 3.45,
       "players": [
         {
           "team": "Michigan State",
           "player": "Alessio Milivojevic",
           "position": "QB",
           "status": "out",
-          "points": 2.68,
+          "points": 2.36,
           "conference": "B10"
         },
         {
@@ -87,7 +87,7 @@
           "player": "Jayden Savoury",
           "position": "TE",
           "status": "out",
-          "points": 1.24,
+          "points": 1.09,
           "conference": "B10"
         }
       ]
@@ -139,47 +139,8 @@
         }
       ]
     },
-    "Illinois": {
-      "points": 3.22,
-      "players": [
-        {
-          "team": "Illinois",
-          "player": "Katin Houser",
-          "position": "QB",
-          "status": "doubtful",
-          "points": 3.22,
-          "conference": "B10"
-        }
-      ]
-    },
-    "Michigan": {
-      "points": 2.07,
-      "players": [
-        {
-          "team": "Michigan",
-          "player": "JJ Buchanan",
-          "position": "WR",
-          "status": "out",
-          "points": 2.07,
-          "conference": "B10"
-        }
-      ]
-    },
-    "Indiana": {
-      "points": 0.97,
-      "players": [
-        {
-          "team": "Indiana",
-          "player": "Turbo Richard",
-          "position": "RB",
-          "status": "out",
-          "points": 0.97,
-          "conference": "B10"
-        }
-      ]
-    },
     "Rutgers": {
-      "points": 6.7,
+      "points": 2.61,
       "players": [
         {
           "team": "Rutgers",
@@ -188,19 +149,11 @@
           "status": "out",
           "points": 2.61,
           "conference": "B10"
-        },
-        {
-          "team": "Rutgers",
-          "player": "Dylan Lonergan",
-          "position": "QB",
-          "status": "doubtful",
-          "points": 4.09,
-          "conference": "B10"
         }
       ]
     },
     "Penn State": {
-      "points": 0.41,
+      "points": 0.81,
       "players": [
         {
           "team": "Penn State",
@@ -209,18 +162,26 @@
           "status": "out",
           "points": 0.41,
           "conference": "B10"
+        },
+        {
+          "team": "Penn State",
+          "player": "Carson Hansen",
+          "position": "RB",
+          "status": "out",
+          "points": 0.4,
+          "conference": "B10"
         }
       ]
     },
     "Clemson": {
-      "points": 8.71,
+      "points": 3.52,
       "players": [
         {
           "team": "Clemson",
           "player": "Tait Reynolds",
           "position": "QB",
           "status": "out",
-          "points": 6.0,
+          "points": 2.34,
           "conference": "ACC"
         },
         {
@@ -228,7 +189,7 @@
           "player": "Tyler Brown",
           "position": "WR",
           "status": "out",
-          "points": 0.78,
+          "points": 0.89,
           "conference": "ACC"
         },
         {
@@ -236,7 +197,7 @@
           "player": "Christopher Vizzina",
           "position": "QB",
           "status": "out",
-          "points": 1.93,
+          "points": 0.29,
           "conference": "ACC"
         }
       ]
@@ -255,14 +216,14 @@
       ]
     },
     "NC State": {
-      "points": 2.39,
+      "points": 2.99,
       "players": [
         {
           "team": "NC State",
           "player": "Keenan Jackson",
           "position": "WR",
           "status": "out",
-          "points": 1.9,
+          "points": 2.34,
           "conference": "ACC"
         },
         {
@@ -270,7 +231,7 @@
           "player": "Will Wilson",
           "position": "QB",
           "status": "out",
-          "points": 0.49,
+          "points": 0.65,
           "conference": "ACC"
         }
       ]
