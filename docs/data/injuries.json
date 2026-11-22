@@ -1,30 +1,30 @@
 {
   "season": 2026,
   "rating_week": 12,
-  "fetched_at": "2026-11-21T18:59:55+00:00",
+  "fetched_at": "2026-11-22T19:21:56+00:00",
   "teams": {
     "Florida": {
-      "points": 0.5,
+      "points": 0.52,
       "players": [
         {
           "team": "Florida",
           "player": "Vernell Brown III",
           "position": "WR",
           "status": "out",
-          "points": 0.5,
+          "points": 0.52,
           "conference": "SEC"
         }
       ]
     },
     "Tennessee": {
-      "points": 3.39,
+      "points": 3.17,
       "players": [
         {
           "team": "Tennessee",
           "player": "Mike Matthews",
           "position": "WR",
           "status": "out",
-          "points": 2.42,
+          "points": 2.21,
           "conference": "SEC"
         },
         {
@@ -32,20 +32,20 @@
           "player": "Daune Morris",
           "position": "RB",
           "status": "out",
-          "points": 0.97,
+          "points": 0.96,
           "conference": "SEC"
         }
       ]
     },
     "Texas A&M": {
-      "points": 0.71,
+      "points": 0.63,
       "players": [
         {
           "team": "Texas A&M",
           "player": "Terry Bussey",
           "position": "WR",
           "status": "out",
-          "points": 0.71,
+          "points": 0.63,
           "conference": "SEC"
         }
       ]
@@ -93,14 +93,14 @@
       ]
     },
     "Ohio State": {
-      "points": 5.1,
+      "points": 3.38,
       "players": [
         {
           "team": "Ohio State",
           "player": "Julian Sayin",
           "position": "QB",
           "status": "out",
-          "points": 4.47,
+          "points": 2.89,
           "conference": "B10"
         },
         {
@@ -108,7 +108,7 @@
           "player": "Ja\u2019Kobi Jackson",
           "position": "RB",
           "status": "out",
-          "points": 0.63,
+          "points": 0.49,
           "conference": "B10"
         }
       ]
@@ -127,40 +127,79 @@
       ]
     },
     "Iowa": {
-      "points": 1.45,
+      "points": 1.12,
       "players": [
         {
           "team": "Iowa",
           "player": "Kamari Moulton",
           "position": "RB",
           "status": "out",
-          "points": 1.45,
+          "points": 1.12,
+          "conference": "B10"
+        }
+      ]
+    },
+    "Illinois": {
+      "points": 0.27,
+      "players": [
+        {
+          "team": "Illinois",
+          "player": "Ca'Lil Valentine",
+          "position": "RB",
+          "status": "out",
+          "points": 0.27,
+          "conference": "B10"
+        }
+      ]
+    },
+    "Michigan": {
+      "points": 1.31,
+      "players": [
+        {
+          "team": "Michigan",
+          "player": "JJ Buchanan",
+          "position": "WR",
+          "status": "out",
+          "points": 1.31,
+          "conference": "B10"
+        }
+      ]
+    },
+    "Indiana": {
+      "points": 1.0,
+      "players": [
+        {
+          "team": "Indiana",
+          "player": "Turbo Richard",
+          "position": "RB",
+          "status": "out",
+          "points": 1.0,
           "conference": "B10"
         }
       ]
     },
     "Rutgers": {
-      "points": 2.61,
+      "points": 2.63,
       "players": [
         {
           "team": "Rutgers",
           "player": "KJ Duff",
           "position": "WR",
           "status": "out",
-          "points": 2.61,
+          "points": 2.63,
           "conference": "B10"
         }
       ]
     },
     "Penn State": {
-      "points": 0.81,
+      "points": 1.19,
       "players": [
         {
           "team": "Penn State",
           "player": "Koby Howard",
           "position": "WR",
           "status": "out",
-          "points": 0.41,
+          "points": 0.28,
           "conference": "B10"
         },
         {
@@ -168,7 +207,7 @@
           "player": "Carson Hansen",
           "position": "RB",
           "status": "out",
-          "points": 0.4,
+          "points": 0.91,
           "conference": "B10"
         }
       ]
@@ -203,27 +242,27 @@
       ]
     },
     "Syracuse": {
-      "points": 0.82,
+      "points": 0.77,
       "players": [
         {
           "team": "Syracuse",
           "player": "Amari Odom",
           "position": "QB",
           "status": "out",
-          "points": 0.82,
+          "points": 0.77,
           "conference": "ACC"
         }
       ]
     },
     "NC State": {
-      "points": 2.99,
+      "points": 2.2,
       "players": [
         {
           "team": "NC State",
           "player": "Keenan Jackson",
           "position": "WR",
           "status": "out",
-          "points": 2.34,
+          "points": 1.87,
           "conference": "ACC"
         },
         {
@@ -231,20 +270,20 @@
           "player": "Will Wilson",
           "position": "QB",
           "status": "out",
-          "points": 0.65,
+          "points": 0.33,
           "conference": "ACC"
         }
       ]
     },
     "Florida State": {
-      "points": 1.91,
+      "points": 1.66,
       "players": [
         {
           "team": "Florida State",
           "player": "Samuel Singleton Jr.",
           "position": "RB",
           "status": "out",
-          "points": 0.92,
+          "points": 0.8,
           "conference": "ACC"
         },
         {
@@ -252,7 +291,7 @@
           "player": "Amari Thomas",
           "position": "RB",
           "status": "out",
-          "points": 0.54,
+          "points": 0.47,
           "conference": "ACC"
         },
         {
@@ -260,69 +299,69 @@
           "player": "Ousmane Kromah",
           "position": "RB",
           "status": "out",
-          "points": 0.45,
+          "points": 0.39,
           "conference": "ACC"
         }
       ]
     },
     "Miami": {
-      "points": 0.34,
+      "points": 0.45,
       "players": [
         {
           "team": "Miami",
           "player": "Malachi Toney",
           "position": "WR",
           "status": "out",
-          "points": 0.34,
+          "points": 0.45,
           "conference": "ACC"
         }
       ]
     },
     "Pittsburgh": {
-      "points": 5.71,
+      "points": 5.78,
       "players": [
         {
           "team": "Pittsburgh",
           "player": "Mason Heintschel",
           "position": "QB",
           "status": "out",
-          "points": 5.71,
+          "points": 5.78,
           "conference": "ACC"
         }
       ]
     },
     "Kansas": {
-      "points": 0.41,
+      "points": 0.36,
       "players": [
         {
           "team": "Kansas",
           "player": "Jalen Dupree",
           "position": "RB",
           "status": "out",
-          "points": 0.41,
-          "conference": "B12"
-        }
-      ]
-    },
-    "Arizona": {
-      "points": 0.21,
-      "players": [
-        {
-          "team": "Arizona",
-          "player": "Ismail Mahdi",
-          "position": "RB",
-          "status": "out",
-          "points": 0.21,
+          "points": 0.36,
           "conference": "B12"
         }
       ]
     },
     "Kansas State": {
-      "points": 6.0,
+      "points": 3.95,
       "players": [
         {
           "team": "Kansas State",
           "player": "Avery Johnson",
+          "position": "QB",
+          "status": "out",
+          "points": 3.95,
+          "conference": "B12"
+        }
+      ]
+    },
+    "TCU": {
+      "points": 6.0,
+      "players": [
+        {
+          "team": "TCU",
+          "player": "Jaden Craig",
           "position": "QB",
           "status": "out",
           "points": 6.0,

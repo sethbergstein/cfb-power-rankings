@@ -1,33 +1,33 @@
 team,rank,pd,o,e,qb_exp,qb_qual,inj_new_loss,power,starter,alt_qb,p_starter,qb_note,record,pt_diff
-CIN,1,7.529,0.113,0.007,0.037,0.02,0.0,9.766,J.Burrow,J.Burrow,1.0,last game QB,7-2,85
-JAX,2,10.026,0.084,-0.057,0.005,0.0,1.114,9.685,T.Lawrence,T.Lawrence,1.0,last game QB,7-2,125
-SF,3,6.514,0.122,-0.013,-0.005,0.02,0.994,8.042,B.Purdy,B.Purdy,1.0,last game QB,8-1,85
-BUF,4,7.567,0.099,-0.006,0.004,0.002,2.599,6.734,J.Allen,J.Allen,1.0,last game QB,8-1,88
-KC,5,5.386,0.083,-0.034,0.031,0.007,1.635,5.798,P.Mahomes,P.Mahomes,1.0,last game QB,7-2,81
-DET,6,4.568,0.07,0.029,0.004,0.001,0.573,5.619,J.Goff,J.Goff,1.0,last game QB,7-2,58
-CHI,7,5.025,0.036,-0.006,0.048,0.005,0.656,5.559,C.Williams,C.Williams,1.0,last game QB,7-2,57
-LA,8,3.377,0.038,-0.08,0.004,0.0,0.0,4.587,M.Stafford,M.Stafford,1.0,last game QB,6-4,61
-MIN,9,5.26,-0.07,-0.093,0.193,0.033,1.371,4.234,K.Cousins,K.Cousins,1.0,last game QB,7-2,50
-HOU,10,2.413,0.024,-0.011,0.012,0.008,0.0,3.712,C.Stroud,C.Stroud,1.0,played week 11; next report not out,4-6,37
-DEN,11,2.617,0.007,-0.022,0.0,0.0,0.345,3.05,B.Nix,B.Nix,1.0,last game QB,7-2,12
-GB,12,1.532,0.008,-0.027,0.014,0.003,0.0,2.644,J.Love,J.Love,1.0,last game QB,6-4,5
-SEA,13,3.29,-0.023,-0.065,-0.201,0.007,0.0,2.33,D.Lock,D.Lock,1.0,last game QB,6-4,48
-PIT,14,1.387,-0.01,-0.003,0.017,0.003,1.29,1.045,A.Rodgers,A.Rodgers,1.0,last game QB,6-3,16
-TB,15,3.345,-0.058,-0.091,-0.109,-0.004,1.117,1.022,B.Mayfield,J.Daniels,0.558,last game QB Questionable (limited practice),3-6,24
-CAR,16,-1.48,0.023,0.013,-0.001,-0.001,0.77,-0.23,B.Young,B.Young,1.0,last game QB,4-5,-17
-DAL,17,-1.026,0.067,0.093,0.007,0.001,2.403,-0.413,D.Prescott,D.Prescott,1.0,last game QB,4-6,4
-CLE,18,-2.971,-0.04,-0.005,0.147,0.019,0.0,-0.846,D.Watson,D.Watson,1.0,last game QB,6-4,-32
-NE,19,-0.114,0.011,0.028,-0.255,-0.084,0.0,-1.353,T.DeVito,T.DeVito,1.0,last game QB,5-5,-21
-WAS,20,-3.387,-0.016,0.027,-0.003,0.009,0.0,-1.658,J.Daniels,J.Daniels,1.0,last game QB,3-5-1,-27
-NYG,21,-1.741,-0.011,0.001,-0.218,-0.025,0.0,-1.943,J.McCarthy,J.McCarthy,1.0,last game QB,5-3-1,7
-ATL,22,-2.916,-0.056,-0.001,-0.057,-0.002,0.0,-2.523,M.Penix,M.Penix,1.0,last game QB,3-7,-57
-BAL,23,-4.702,-0.015,0.008,0.162,-0.055,1.455,-4.098,J.Brissett,J.Brissett,1.0,last game QB,4-6,-50
-NO,24,-3.454,-0.035,0.032,0.009,0.007,2.652,-4.424,T.Shough,T.Shough,1.0,last game QB,3-6,-34
-IND,25,-6.258,-0.093,0.02,0.029,-0.008,0.0,-5.496,D.Jones,D.Jones,1.0,played week 11; next report not out,3-8,-86
-LV,26,-2.775,-0.009,0.052,-0.631,-0.019,0.926,-5.636,F.Mendoza,F.Mendoza,1.0,last game QB,4-6,-38
-ARI,27,-7.454,-0.031,0.051,-0.164,0.002,0.0,-6.093,C.Beck,J.Brissett,0.312,last game QB Questionable (dnp practice),3-7,-105
-TEN,28,-7.123,-0.052,0.063,0.003,-0.0,1.136,-6.404,C.Ward,C.Ward,1.0,last game QB,1-8,-72
-MIA,29,-5.535,-0.047,0.028,-0.268,-0.013,1.544,-7.065,K.McCord,K.McCord,1.0,last game QB,1-8,-76
-NYJ,30,-4.537,-0.019,0.032,-0.518,0.018,2.329,-7.281,C.Klubnik,C.Klubnik,1.0,last game QB,2-8,-60
-LAC,31,-7.795,-0.114,-0.009,0.031,0.002,2.062,-8.78,J.Herbert,J.Herbert,1.0,last game QB,1-8,-95
-PHI,32,-6.569,-0.085,0.038,-0.39,-0.016,1.856,-9.587,J.Milton,J.Milton,1.0,last game QB,2-7,-73
+JAX,1,10.026,0.084,-0.057,0.005,0.0,1.114,9.757,T.Lawrence,T.Lawrence,1.0,last game QB,7-2,125
+CIN,2,7.529,0.113,0.007,0.037,0.02,1.826,8.208,J.Burrow,J.Burrow,1.0,last game QB,7-2,85
+SF,3,6.514,0.122,-0.013,-0.005,0.02,0.994,8.114,B.Purdy,B.Purdy,1.0,last game QB,8-1,85
+BUF,4,7.567,0.099,-0.006,0.004,0.002,2.599,6.806,J.Allen,J.Allen,1.0,last game QB,8-1,88
+KC,5,5.386,0.083,-0.034,0.031,0.007,1.635,5.869,P.Mahomes,P.Mahomes,1.0,last game QB,7-2,81
+DET,6,4.568,0.07,0.029,0.004,0.001,0.573,5.691,J.Goff,J.Goff,1.0,last game QB,7-2,58
+CHI,7,5.025,0.036,-0.006,0.048,0.005,0.656,5.631,C.Williams,C.Williams,1.0,last game QB,7-2,57
+LA,8,3.377,0.038,-0.08,0.004,0.0,0.0,4.659,M.Stafford,M.Stafford,1.0,last game QB,6-4,61
+MIN,9,5.26,-0.07,-0.093,0.193,0.033,1.371,4.306,K.Cousins,K.Cousins,1.0,last game QB,7-2,50
+HOU,10,2.413,0.024,-0.011,0.012,0.008,0.0,3.783,C.Stroud,C.Stroud,1.0,played week 11; next report not out,4-6,37
+DEN,11,2.617,0.007,-0.022,0.0,0.0,0.345,3.122,B.Nix,B.Nix,1.0,last game QB,7-2,12
+GB,12,1.532,0.008,-0.027,0.014,0.003,0.0,2.716,J.Love,J.Love,1.0,last game QB,6-4,5
+SEA,13,3.29,-0.023,-0.065,-0.201,0.007,0.0,2.401,D.Lock,D.Lock,1.0,last game QB,6-4,48
+PIT,14,1.387,-0.01,-0.003,0.017,0.003,1.29,1.116,A.Rodgers,A.Rodgers,1.0,last game QB,6-3,16
+TB,15,3.345,-0.058,-0.091,-0.109,-0.004,1.117,1.093,B.Mayfield,J.Daniels,0.558,last game QB Questionable (limited practice),3-6,24
+CAR,16,-1.48,0.023,0.013,-0.001,-0.001,0.77,-0.159,B.Young,B.Young,1.0,last game QB,4-5,-17
+DAL,17,-1.026,0.067,0.093,0.007,0.001,2.403,-0.341,D.Prescott,D.Prescott,1.0,last game QB,4-6,4
+CLE,18,-2.971,-0.04,-0.005,0.147,0.019,0.0,-0.775,D.Watson,D.Watson,1.0,last game QB,6-4,-32
+NE,19,-0.114,0.011,0.028,-0.255,-0.084,0.0,-1.281,T.DeVito,T.DeVito,1.0,last game QB,5-5,-21
+NYG,20,-1.741,-0.011,0.001,-0.218,-0.025,0.0,-1.871,J.McCarthy,J.McCarthy,1.0,last game QB,5-3-1,7
+WAS,21,-3.387,-0.016,0.027,-0.003,0.009,0.736,-2.243,J.Daniels,J.Daniels,1.0,last game QB,3-5-1,-27
+ATL,22,-2.916,-0.056,-0.001,-0.057,-0.002,0.0,-2.452,M.Penix,M.Penix,1.0,last game QB,3-7,-57
+BAL,23,-4.702,-0.015,0.008,0.162,-0.055,1.455,-4.026,J.Brissett,J.Brissett,1.0,last game QB,4-6,-50
+NO,24,-3.454,-0.035,0.032,0.009,0.007,2.652,-4.353,T.Shough,T.Shough,1.0,last game QB,3-6,-34
+IND,25,-6.258,-0.093,0.02,0.029,-0.008,0.0,-5.424,D.Jones,D.Jones,1.0,played week 11; next report not out,3-8,-86
+LV,26,-2.775,-0.009,0.052,-0.631,-0.019,0.926,-5.564,F.Mendoza,F.Mendoza,1.0,last game QB,4-6,-38
+ARI,27,-7.454,-0.031,0.051,-0.164,0.002,0.0,-6.022,C.Beck,J.Brissett,0.312,last game QB Questionable (dnp practice),3-7,-105
+TEN,28,-7.123,-0.052,0.063,0.003,-0.0,1.136,-6.333,C.Ward,C.Ward,1.0,last game QB,1-8,-72
+MIA,29,-5.535,-0.047,0.028,-0.268,-0.013,1.544,-6.993,K.McCord,K.McCord,1.0,last game QB,1-8,-76
+NYJ,30,-4.537,-0.019,0.032,-0.518,0.018,2.329,-7.209,C.Klubnik,C.Klubnik,1.0,last game QB,2-8,-60
+LAC,31,-7.795,-0.114,-0.009,0.031,0.002,2.062,-8.708,J.Herbert,J.Herbert,1.0,last game QB,1-8,-95
+PHI,32,-6.569,-0.085,0.038,-0.39,-0.016,1.856,-9.516,J.Milton,J.Milton,1.0,last game QB,2-7,-73
