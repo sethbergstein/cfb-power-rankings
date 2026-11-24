@@ -1,33 +1,33 @@
 team,rank,pd,o,e,qb_exp,qb_qual,inj_new_loss,power,starter,alt_qb,p_starter,qb_note,record,pt_diff
-SF,1,8.518,0.137,-0.021,-0.005,0.02,0.0,9.927,B.Purdy,B.Purdy,1.0,played week 11; next report not out,9-1,110
-JAX,2,8.649,0.069,-0.066,0.005,0.0,0.0,8.443,T.Lawrence,T.Lawrence,1.0,played week 11; next report not out,7-3,120
-BUF,3,7.782,0.087,-0.027,0.004,0.002,0.0,8.135,J.Allen,J.Allen,1.0,played week 11; next report not out,9-1,105
-KC,4,6.725,0.087,-0.042,0.031,0.007,0.0,7.529,P.Mahomes,P.Mahomes,1.0,played week 11; next report not out,8-2,108
-CIN,5,7.0,0.11,0.012,0.037,0.02,1.826,6.802,J.Burrow,J.Burrow,1.0,last game QB,7-2,85
-DET,6,4.892,0.093,0.039,0.004,0.001,0.0,5.986,J.Goff,J.Goff,1.0,played week 11; next report not out,8-2,68
-CHI,7,4.687,0.019,-0.021,0.048,0.005,0.0,4.677,C.Williams,C.Williams,1.0,played week 11; next report not out,8-2,65
-LA,8,3.853,0.046,-0.074,0.004,0.0,0.0,4.255,M.Stafford,M.Stafford,1.0,last game QB,6-4,61
-DEN,9,3.674,0.006,-0.025,0.0,0.0,0.0,3.31,B.Nix,B.Nix,1.0,played week 11; next report not out,8-2,26
-MIN,10,3.312,-0.066,-0.069,0.193,0.033,0.0,3.159,K.Cousins,K.Cousins,1.0,played week 11; next report not out,7-3,25
-HOU,11,2.352,0.022,-0.012,0.012,0.008,0.0,2.761,C.Stroud,C.Stroud,1.0,played week 11; next report not out,4-6,37
-DAL,12,0.256,0.084,0.091,0.007,0.001,0.0,2.212,D.Prescott,D.Prescott,1.0,played week 11; next report not out,5-6,25
-TB,13,2.297,-0.057,-0.072,0.19,0.006,0.0,2.107,B.Mayfield,B.Mayfield,1.0,played week 11; next report not out,3-7,14
-SEA,14,3.537,-0.025,-0.067,-0.201,0.007,0.0,1.624,D.Lock,D.Lock,1.0,last game QB,6-4,48
-GB,15,1.186,-0.001,-0.03,0.014,0.003,0.0,1.358,J.Love,J.Love,1.0,last game QB,6-4,5
-PIT,16,0.284,-0.023,-0.01,0.017,0.003,0.0,0.226,A.Rodgers,A.Rodgers,1.0,played week 11; next report not out,6-4,13
-CAR,17,-1.58,0.023,0.016,-0.001,-0.001,0.0,-0.487,B.Young,B.Young,1.0,played week 11; next report not out,5-5,-15
-NYG,18,-0.322,-0.022,-0.016,-0.218,-0.026,0.0,-1.903,J.McCarthy,J.McCarthy,1.0,played week 11; next report not out,6-3-1,12
-CLE,19,-3.424,-0.046,-0.007,0.147,0.019,0.0,-2.181,D.Watson,D.Watson,1.0,last game QB,6-4,-32
-NE,20,-0.273,0.012,0.024,-0.255,-0.082,0.0,-2.282,T.DeVito,T.DeVito,1.0,last game QB,5-5,-21
-WAS,21,-2.664,-0.015,0.024,-0.003,0.009,0.736,-2.585,J.Daniels,J.Daniels,1.0,last game QB,3-5-1,-27
-NYJ,22,-4.617,-0.004,0.043,0.114,0.011,0.0,-2.596,G.Smith,G.Smith,1.0,played week 11; next report not out,3-8,-57
-NO,23,-3.766,-0.039,0.025,0.009,0.007,0.0,-3.226,T.Shough,T.Shough,1.0,played week 11; next report not out,3-7,-42
-ATL,24,-3.048,-0.053,0.004,-0.057,-0.002,0.0,-3.432,M.Penix,M.Penix,1.0,last game QB,3-7,-57
-BAL,25,-4.796,-0.018,0.008,0.162,-0.055,0.0,-3.774,J.Brissett,J.Brissett,1.0,played week 11; next report not out,4-7,-52
-LV,26,-3.06,0.002,0.054,-0.631,-0.019,0.0,-5.662,F.Mendoza,F.Mendoza,1.0,played week 11; next report not out,4-7,-52
-IND,27,-6.427,-0.093,0.022,0.029,-0.008,0.0,-6.483,D.Jones,D.Jones,1.0,played week 11; next report not out,3-8,-86
-MIA,28,-5.751,-0.065,0.017,-0.268,-0.012,0.0,-7.035,K.McCord,K.McCord,1.0,played week 11; next report not out,1-9,-93
-TEN,29,-8.333,-0.052,0.084,0.003,-0.0,0.0,-7.199,C.Ward,C.Ward,1.0,played week 11; next report not out,1-9,-93
-LAC,30,-7.525,-0.094,0.014,0.031,0.002,0.0,-7.201,J.Herbert,J.Herbert,1.0,played week 11; next report not out,1-9,-98
-PHI,31,-5.664,-0.09,0.026,-0.39,-0.016,0.0,-8.171,J.Milton,J.Milton,1.0,played week 11; next report not out,3-7,-70
-ARI,32,-7.754,-0.034,0.055,-0.471,0.038,0.0,-8.294,J.Johnson,J.Johnson,1.0,played week 11; next report not out,3-8,-132
+SF,1,8.615,0.138,-0.021,-0.005,0.02,0.0,9.943,B.Purdy,B.Purdy,1.0,played week 11; next report not out,9-1,110
+JAX,2,8.578,0.069,-0.066,0.005,0.0,0.0,8.313,T.Lawrence,T.Lawrence,1.0,played week 11; next report not out,7-3,120
+BUF,3,7.773,0.087,-0.026,0.004,0.002,0.0,8.056,J.Allen,J.Allen,1.0,played week 11; next report not out,9-1,105
+CIN,4,6.045,0.103,0.016,0.037,0.02,0.0,7.481,J.Burrow,J.Burrow,1.0,played week 11; next report not out,7-3,83
+KC,5,6.735,0.087,-0.042,0.031,0.007,0.0,7.467,P.Mahomes,P.Mahomes,1.0,played week 11; next report not out,8-2,108
+DET,6,4.867,0.093,0.039,0.004,0.001,0.0,5.895,J.Goff,J.Goff,1.0,played week 11; next report not out,8-2,68
+CHI,7,4.675,0.019,-0.021,0.048,0.005,0.0,4.596,C.Williams,C.Williams,1.0,played week 11; next report not out,8-2,65
+LA,8,3.987,0.047,-0.074,0.004,0.0,0.0,4.304,M.Stafford,M.Stafford,1.0,last game QB,6-4,61
+DEN,9,3.705,0.006,-0.025,0.0,0.0,0.0,3.265,B.Nix,B.Nix,1.0,played week 11; next report not out,8-2,26
+MIN,10,3.305,-0.066,-0.069,0.193,0.033,0.0,3.082,K.Cousins,K.Cousins,1.0,played week 11; next report not out,7-3,25
+HOU,11,2.285,0.021,-0.011,0.012,0.008,0.0,2.631,C.Stroud,C.Stroud,1.0,played week 11; next report not out,4-6,37
+DAL,12,0.343,0.085,0.091,0.007,0.001,0.0,2.217,D.Prescott,D.Prescott,1.0,played week 11; next report not out,5-6,25
+TB,13,2.189,-0.057,-0.072,0.19,0.006,0.0,1.945,B.Mayfield,B.Mayfield,1.0,played week 11; next report not out,3-7,14
+SEA,14,3.636,-0.025,-0.068,-0.201,0.007,0.0,1.643,D.Lock,D.Lock,1.0,last game QB,6-4,48
+GB,15,1.167,-0.001,-0.03,0.014,0.003,0.0,1.271,J.Love,J.Love,1.0,last game QB,6-4,5
+PIT,16,0.115,-0.023,-0.009,0.017,0.003,0.0,0.011,A.Rodgers,A.Rodgers,1.0,played week 11; next report not out,6-4,13
+CAR,17,-1.603,0.023,0.016,-0.001,-0.001,0.0,-0.576,B.Young,B.Young,1.0,played week 11; next report not out,5-5,-15
+WAS,18,-1.69,-0.01,0.017,-0.003,0.009,0.0,-1.154,J.Daniels,J.Daniels,1.0,played week 11; next report not out,4-5-1,-25
+NYG,19,-0.148,-0.02,-0.017,-0.218,-0.026,0.0,-1.815,J.McCarthy,J.McCarthy,1.0,played week 11; next report not out,6-3-1,12
+CLE,20,-3.485,-0.046,-0.007,0.147,0.019,0.0,-2.305,D.Watson,D.Watson,1.0,last game QB,6-4,-32
+NE,21,-0.288,0.012,0.024,-0.255,-0.082,0.0,-2.366,T.DeVito,T.DeVito,1.0,last game QB,5-5,-21
+NYJ,22,-4.632,-0.004,0.043,0.114,0.011,0.0,-2.679,G.Smith,G.Smith,1.0,played week 11; next report not out,3-8,-57
+NO,23,-3.798,-0.039,0.025,0.009,0.007,0.0,-3.323,T.Shough,T.Shough,1.0,played week 11; next report not out,3-7,-42
+ATL,24,-3.163,-0.053,0.004,-0.057,-0.002,0.0,-3.6,M.Penix,M.Penix,1.0,last game QB,3-7,-57
+BAL,25,-4.884,-0.018,0.008,0.162,-0.055,0.0,-3.921,J.Brissett,J.Brissett,1.0,played week 11; next report not out,4-7,-52
+LV,26,-3.037,0.002,0.054,-0.631,-0.019,0.0,-5.714,F.Mendoza,F.Mendoza,1.0,played week 11; next report not out,4-7,-52
+IND,27,-6.387,-0.093,0.022,0.029,-0.008,0.0,-6.518,D.Jones,D.Jones,1.0,played week 11; next report not out,3-8,-86
+MIA,28,-5.816,-0.065,0.017,-0.268,-0.012,0.0,-7.162,K.McCord,K.McCord,1.0,played week 11; next report not out,1-9,-93
+LAC,29,-7.509,-0.094,0.014,0.031,0.002,0.0,-7.258,J.Herbert,J.Herbert,1.0,played week 11; next report not out,1-9,-98
+TEN,30,-8.399,-0.053,0.084,0.003,-0.0,0.0,-7.328,C.Ward,C.Ward,1.0,played week 11; next report not out,1-9,-93
+PHI,31,-5.504,-0.089,0.025,-0.39,-0.016,0.0,-8.098,J.Milton,J.Milton,1.0,played week 11; next report not out,3-7,-70
+ARI,32,-7.679,-0.034,0.055,-0.471,0.038,0.0,-8.302,J.Johnson,J.Johnson,1.0,played week 11; next report not out,3-8,-132
