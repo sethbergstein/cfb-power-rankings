@@ -1,8 +1,68 @@
 {
   "season": 2026,
-  "rating_week": 12,
-  "fetched_at": "2026-11-24T22:03:53+00:00",
+  "rating_week": 13,
+  "fetched_at": "2026-11-25T21:14:54+00:00",
   "teams": {
+    "Mississippi State": {
+      "points": 7.77,
+      "players": [
+        {
+          "team": "Mississippi State",
+          "player": "Kamario Taylor",
+          "position": "QB",
+          "status": "out",
+          "points": 6.0,
+          "conference": "SEC"
+        },
+        {
+          "team": "Mississippi State",
+          "player": "AJ Swann",
+          "position": "QB",
+          "status": "doubtful",
+          "points": 1.77,
+          "conference": "SEC"
+        }
+      ]
+    },
+    "Ole Miss": {
+      "points": 0.57,
+      "players": [
+        {
+          "team": "Ole Miss",
+          "player": "Kewan Lacy",
+          "position": "RB",
+          "status": "out",
+          "points": 0.57,
+          "conference": "SEC"
+        }
+      ]
+    },
+    "Texas A&M": {
+      "points": 0.63,
+      "players": [
+        {
+          "team": "Texas A&M",
+          "player": "Terry Bussey",
+          "position": "WR",
+          "status": "out",
+          "points": 0.63,
+          "conference": "SEC"
+        }
+      ]
+    },
+    "Iowa": {
+      "points": 1.12,
+      "players": [
+        {
+          "team": "Iowa",
+          "player": "Kamari Moulton",
+          "position": "RB",
+          "status": "out",
+          "points": 1.12,
+          "conference": "B10"
+        }
+      ]
+    },
     "TCU": {
       "points": 6.0,
       "players": [
@@ -12,6 +72,19 @@
           "position": "QB",
           "status": "out",
           "points": 6.0,
+          "conference": "B12"
+        }
+      ]
+    },
+    "West Virginia": {
+      "points": 2.79,
+      "players": [
+        {
+          "team": "West Virginia",
+          "player": "Michael Hawkins Jr.",
+          "position": "QB",
+          "status": "doubtful",
+          "points": 2.79,
           "conference": "B12"
         }
       ]
