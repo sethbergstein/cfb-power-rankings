@@ -1,10 +1,10 @@
 {
   "season": 2026,
   "rating_week": 13,
-  "fetched_at": "2026-11-26T21:13:14+00:00",
+  "fetched_at": "2026-11-27T20:58:37+00:00",
   "teams": {
     "Mississippi State": {
-      "points": 7.77,
+      "points": 6.0,
       "players": [
         {
           "team": "Mississippi State",
@@ -13,26 +13,18 @@
           "status": "out",
           "points": 6.0,
           "conference": "SEC"
-        },
-        {
-          "team": "Mississippi State",
-          "player": "AJ Swann",
-          "position": "QB",
-          "status": "doubtful",
-          "points": 1.77,
-          "conference": "SEC"
         }
       ]
     },
     "Ole Miss": {
-      "points": 0.57,
+      "points": 0.51,
       "players": [
         {
           "team": "Ole Miss",
           "player": "Kewan Lacy",
           "position": "RB",
           "status": "out",
-          "points": 0.57,
+          "points": 0.51,
           "conference": "SEC"
         }
       ]
@@ -72,14 +64,14 @@
       ]
     },
     "Iowa": {
-      "points": 1.12,
+      "points": 0.84,
       "players": [
         {
           "team": "Iowa",
           "player": "Kamari Moulton",
           "position": "RB",
           "status": "out",
-          "points": 1.12,
+          "points": 0.84,
           "conference": "B10"
         }
       ]
@@ -252,7 +244,7 @@
       ]
     },
     "Pittsburgh": {
-      "points": 6.89,
+      "points": 6.95,
       "players": [
         {
           "team": "Pittsburgh",
@@ -266,21 +258,21 @@
           "team": "Pittsburgh",
           "player": "Damon Ferguson Jr.",
           "position": "RB",
-          "status": "doubtful",
-          "points": 1.11,
+          "status": "out",
+          "points": 1.17,
           "conference": "ACC"
         }
       ]
     },
     "TCU": {
-      "points": 6.0,
+      "points": 4.39,
       "players": [
         {
           "team": "TCU",
           "player": "Jaden Craig",
           "position": "QB",
           "status": "out",
-          "points": 6.0,
+          "points": 4.39,
           "conference": "B12"
         }
       ]
