@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "rating_week": 13,
-  "fetched_at": "2026-11-27T20:58:37+00:00",
+  "fetched_at": "2026-11-28T19:57:41+00:00",
   "teams": {
     "Mississippi State": {
       "points": 6.0,
@@ -30,14 +30,14 @@
       ]
     },
     "Texas A&M": {
-      "points": 0.63,
+      "points": 0.64,
       "players": [
         {
           "team": "Texas A&M",
           "player": "Terry Bussey",
           "position": "WR",
           "status": "out",
-          "points": 0.63,
+          "points": 0.64,
           "conference": "SEC"
         }
       ]
@@ -111,8 +111,16 @@
       ]
     },
     "Illinois": {
-      "points": 0.27,
+      "points": 2.05,
       "players": [
+        {
+          "team": "Illinois",
+          "player": "Katin Houser",
+          "position": "QB",
+          "status": "out",
+          "points": 1.78,
+          "conference": "B10"
+        },
         {
           "team": "Illinois",
           "player": "Ca'Lil Valentine",
@@ -150,21 +158,13 @@
       ]
     },
     "Maryland": {
-      "points": 3.03,
+      "points": 2.61,
       "players": [
-        {
-          "team": "Maryland",
-          "player": "Cardell Williams",
-          "position": "QB",
-          "status": "doubtful",
-          "points": 0.42,
-          "conference": "B10"
-        },
         {
           "team": "Maryland",
           "player": "Chris Durr Jr.",
           "position": "WR",
-          "status": "doubtful",
+          "status": "out",
           "points": 2.61,
           "conference": "B10"
         }
@@ -205,28 +205,15 @@
       ]
     },
     "Oregon": {
-      "points": 0.3,
+      "points": 0.32,
       "players": [
         {
           "team": "Oregon",
           "player": "Dante Moore",
           "position": "QB",
           "status": "out",
-          "points": 0.3,
+          "points": 0.32,
           "conference": "B10"
-        }
-      ]
-    },
-    "Miami": {
-      "points": 0.45,
-      "players": [
-        {
-          "team": "Miami",
-          "player": "Malachi Toney",
-          "position": "WR",
-          "status": "doubtful",
-          "points": 0.45,
-          "conference": "ACC"
         }
       ]
     },
@@ -239,6 +226,19 @@
           "position": "WR",
           "status": "out",
           "points": 1.87,
+          "conference": "ACC"
+        }
+      ]
+    },
+    "SMU": {
+      "points": 0.39,
+      "players": [
+        {
+          "team": "SMU",
+          "player": "Ty Hawkins",
+          "position": "QB",
+          "status": "out",
+          "points": 0.39,
           "conference": "ACC"
         }
       ]
@@ -277,28 +277,23 @@
         }
       ]
     },
-    "West Virginia": {
-      "points": 2.79,
-      "players": [
-        {
-          "team": "West Virginia",
-          "player": "Michael Hawkins Jr.",
-          "position": "QB",
-          "status": "doubtful",
-          "points": 2.79,
-          "conference": "B12"
-        }
-      ]
-    },
     "Kansas State": {
-      "points": 3.95,
+      "points": 6.36,
       "players": [
         {
           "team": "Kansas State",
           "player": "Avery Johnson",
           "position": "QB",
           "status": "out",
-          "points": 3.95,
+          "points": 5.52,
+          "conference": "B12"
+        },
+        {
+          "team": "Kansas State",
+          "player": "Dillon Duff",
+          "position": "QB",
+          "status": "out",
+          "points": 0.84,
           "conference": "B12"
         }
       ]
