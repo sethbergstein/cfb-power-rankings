@@ -3,7 +3,7 @@
     "season": 2026,
     "through_week": 12,
     "injury_report_week": 12,
-    "generated_utc": "2026-11-28T19:43Z",
+    "generated_utc": "2026-11-29T20:00Z",
     "engine": "nfl power engine v2",
     "units": "points vs an average team on a neutral field",
     "home_field": 1.45,
@@ -16,14 +16,14 @@
       "rank": 1,
       "team": "BUF",
       "name": "Buffalo Bills",
-      "power": 8.96,
+      "power": 9.02,
       "record": "10-1",
       "point_diff": 108,
       "components": {
         "results_margin": 6.13,
         "offense": 1.46,
         "quarterback": 0.6,
-        "injuries": 0.77
+        "injuries": 0.83
       },
       "ratings": {
         "margin_rating": 7.85,
@@ -40,14 +40,14 @@
       "rank": 2,
       "team": "CIN",
       "name": "Cincinnati Bengals",
-      "power": 8.63,
+      "power": 8.7,
       "record": "7-3",
       "point_diff": 83,
       "components": {
         "results_margin": 5.04,
         "offense": 2.09,
         "quarterback": 1.01,
-        "injuries": 0.49
+        "injuries": 0.55
       },
       "ratings": {
         "margin_rating": 6.45,
@@ -64,14 +64,14 @@
       "rank": 3,
       "team": "KC",
       "name": "Kansas City Chiefs",
-      "power": 8.07,
+      "power": 8.14,
       "record": "8-3",
       "point_diff": 105,
       "components": {
         "results_margin": 4.89,
         "offense": 1.61,
         "quarterback": 0.8,
-        "injuries": 0.77
+        "injuries": 0.83
       },
       "ratings": {
         "margin_rating": 6.26,
@@ -88,14 +88,14 @@
       "rank": 4,
       "team": "SF",
       "name": "San Francisco 49ers",
-      "power": 7.6,
+      "power": 7.66,
       "record": "9-1",
       "point_diff": 110,
       "components": {
         "results_margin": 6.55,
         "offense": 2.69,
         "quarterback": -1.07,
-        "injuries": -0.58
+        "injuries": -0.51
       },
       "ratings": {
         "margin_rating": 8.39,
@@ -112,14 +112,14 @@
       "rank": 5,
       "team": "JAX",
       "name": "Jacksonville Jaguars",
-      "power": 7.44,
+      "power": 7.5,
       "record": "7-3",
       "point_diff": 120,
       "components": {
         "results_margin": 6.71,
         "offense": 1.35,
         "quarterback": 0.57,
-        "injuries": -1.18
+        "injuries": -1.12
       },
       "ratings": {
         "margin_rating": 8.58,
@@ -136,14 +136,14 @@
       "rank": 6,
       "team": "DET",
       "name": "Detroit Lions",
-      "power": 6.72,
+      "power": 6.79,
       "record": "8-3",
       "point_diff": 64,
       "components": {
         "results_margin": 3.48,
         "offense": 1.9,
         "quarterback": 0.58,
-        "injuries": 0.77
+        "injuries": 0.83
       },
       "ratings": {
         "margin_rating": 4.45,
@@ -160,14 +160,14 @@
       "rank": 7,
       "team": "CHI",
       "name": "Chicago Bears",
-      "power": 6.01,
+      "power": 6.07,
       "record": "9-2",
       "point_diff": 69,
       "components": {
         "results_margin": 3.86,
         "offense": 0.51,
         "quarterback": 0.86,
-        "injuries": 0.77
+        "injuries": 0.83
       },
       "ratings": {
         "margin_rating": 4.95,
@@ -184,14 +184,14 @@
       "rank": 8,
       "team": "LA",
       "name": "Los Angeles Rams",
-      "power": 5.79,
+      "power": 5.85,
       "record": "7-4",
       "point_diff": 74,
       "components": {
         "results_margin": 3.55,
         "offense": 0.9,
         "quarterback": 0.57,
-        "injuries": 0.77
+        "injuries": 0.83
       },
       "ratings": {
         "margin_rating": 4.54,
@@ -206,40 +206,16 @@
     },
     {
       "rank": 9,
-      "team": "TB",
-      "name": "Tampa Bay Buccaneers",
-      "power": 3.01,
-      "record": "3-7",
-      "point_diff": 14,
-      "components": {
-        "results_margin": 1.8,
-        "offense": -1.09,
-        "quarterback": 1.53,
-        "injuries": 0.77
-      },
-      "ratings": {
-        "margin_rating": 2.3,
-        "offense_epa_per_play": -0.056,
-        "defense_epa_allowed_per_play": -0.072
-      },
-      "starter": "B.Mayfield",
-      "alt_qb": "B.Mayfield",
-      "starter_prob": 1.0,
-      "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
-    },
-    {
-      "rank": 10,
       "team": "DAL",
       "name": "Dallas Cowboys",
-      "power": 2.99,
+      "power": 3.06,
       "record": "5-7",
       "point_diff": 24,
       "components": {
         "results_margin": -0.09,
         "offense": 1.72,
         "quarterback": 0.59,
-        "injuries": 0.77
+        "injuries": 0.83
       },
       "ratings": {
         "margin_rating": -0.12,
@@ -253,17 +229,17 @@
       "injury_starters_newly_lost": 0.0
     },
     {
-      "rank": 11,
+      "rank": 10,
       "team": "DEN",
       "name": "Denver Broncos",
-      "power": 2.4,
+      "power": 2.47,
       "record": "8-3",
       "point_diff": 4,
       "components": {
         "results_margin": 1.4,
         "offense": -0.32,
         "quarterback": 0.55,
-        "injuries": 0.77
+        "injuries": 0.83
       },
       "ratings": {
         "margin_rating": 1.79,
@@ -277,17 +253,17 @@
       "injury_starters_newly_lost": 0.0
     },
     {
-      "rank": 12,
+      "rank": 11,
       "team": "HOU",
       "name": "Houston Texans",
-      "power": 2.37,
+      "power": 2.43,
       "record": "4-6",
       "point_diff": 37,
       "components": {
         "results_margin": 1.83,
         "offense": 0.42,
         "quarterback": 0.72,
-        "injuries": -0.59
+        "injuries": -0.53
       },
       "ratings": {
         "margin_rating": 2.34,
@@ -301,17 +277,41 @@
       "injury_starters_newly_lost": 1.53
     },
     {
+      "rank": 12,
+      "team": "TB",
+      "name": "Tampa Bay Buccaneers",
+      "power": 1.91,
+      "record": "3-7",
+      "point_diff": 14,
+      "components": {
+        "results_margin": 1.8,
+        "offense": -1.09,
+        "quarterback": 1.53,
+        "injuries": -0.33
+      },
+      "ratings": {
+        "margin_rating": 2.3,
+        "offense_epa_per_play": -0.056,
+        "defense_epa_allowed_per_play": -0.072
+      },
+      "starter": "B.Mayfield",
+      "alt_qb": "B.Mayfield",
+      "starter_prob": 1.0,
+      "qb_note": "last game QB",
+      "injury_starters_newly_lost": 1.3
+    },
+    {
       "rank": 13,
       "team": "GB",
       "name": "Green Bay Packers",
-      "power": 1.62,
+      "power": 1.68,
       "record": "6-5",
       "point_diff": -8,
       "components": {
         "results_margin": 0.31,
         "offense": -0.13,
         "quarterback": 0.66,
-        "injuries": 0.77
+        "injuries": 0.83
       },
       "ratings": {
         "margin_rating": 0.39,
@@ -328,14 +328,14 @@
       "rank": 14,
       "team": "MIN",
       "name": "Minnesota Vikings",
-      "power": 1.5,
+      "power": 1.56,
       "record": "7-3",
       "point_diff": 25,
       "components": {
         "results_margin": 2.51,
         "offense": -1.28,
         "quarterback": 1.23,
-        "injuries": -0.96
+        "injuries": -0.89
       },
       "ratings": {
         "margin_rating": 3.21,
@@ -352,14 +352,14 @@
       "rank": 15,
       "team": "SEA",
       "name": "Seattle Seahawks",
-      "power": 0.42,
+      "power": 0.48,
       "record": "6-4",
       "point_diff": 48,
       "components": {
         "results_margin": 2.63,
         "offense": -0.46,
         "quarterback": -0.4,
-        "injuries": -1.35
+        "injuries": -1.29
       },
       "ratings": {
         "margin_rating": 3.37,
@@ -376,14 +376,14 @@
       "rank": 16,
       "team": "CAR",
       "name": "Carolina Panthers",
-      "power": 0.4,
+      "power": -0.29,
       "record": "5-5",
       "point_diff": -15,
       "components": {
         "results_margin": -1.34,
         "offense": 0.44,
         "quarterback": 0.53,
-        "injuries": 0.77
+        "injuries": 0.08
       },
       "ratings": {
         "margin_rating": -1.71,
@@ -394,20 +394,20 @@
       "alt_qb": "B.Young",
       "starter_prob": 1.0,
       "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
+      "injury_starters_newly_lost": 0.84
     },
     {
       "rank": 17,
       "team": "PIT",
       "name": "Pittsburgh Steelers",
-      "power": -0.7,
+      "power": -0.63,
       "record": "7-4",
       "point_diff": 35,
       "components": {
         "results_margin": 1.69,
         "offense": -0.56,
         "quarterback": -2.59,
-        "injuries": 0.77
+        "injuries": 0.83
       },
       "ratings": {
         "margin_rating": 2.16,
@@ -424,14 +424,14 @@
       "rank": 18,
       "team": "WAS",
       "name": "Washington Commanders",
-      "power": -0.87,
+      "power": -0.81,
       "record": "4-5-1",
       "point_diff": -25,
       "components": {
         "results_margin": -1.23,
         "offense": -0.21,
         "quarterback": 0.68,
-        "injuries": -0.11
+        "injuries": -0.04
       },
       "ratings": {
         "margin_rating": -1.58,
@@ -448,14 +448,14 @@
       "rank": 19,
       "team": "NYG",
       "name": "New York Giants",
-      "power": -1.05,
+      "power": -1.32,
       "record": "6-3-1",
       "point_diff": 12,
       "components": {
         "results_margin": -0.06,
         "offense": -0.39,
         "quarterback": -0.85,
-        "injuries": 0.26
+        "injuries": -0.02
       },
       "ratings": {
         "margin_rating": -0.08,
@@ -466,20 +466,20 @@
       "alt_qb": "J.McCarthy",
       "starter_prob": 1.0,
       "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.57
+      "injury_starters_newly_lost": 0.95
     },
     {
       "rank": 20,
       "team": "CLE",
       "name": "Cleveland Browns",
-      "power": -1.91,
+      "power": -1.73,
       "record": "6-4",
       "point_diff": -32,
       "components": {
         "results_margin": -2.42,
         "offense": -0.81,
         "quarterback": 1.62,
-        "injuries": -0.29
+        "injuries": -0.12
       },
       "ratings": {
         "margin_rating": -3.09,
@@ -490,20 +490,20 @@
       "alt_qb": "D.Watson",
       "starter_prob": 1.0,
       "qb_note": "last game QB",
-      "injury_starters_newly_lost": 1.19
+      "injury_starters_newly_lost": 1.07
     },
     {
       "rank": 21,
       "team": "NYJ",
       "name": "New York Jets",
-      "power": -2.03,
+      "power": -1.96,
       "record": "3-8",
       "point_diff": -57,
       "components": {
         "results_margin": -3.68,
         "offense": -0.06,
         "quarterback": 1.28,
-        "injuries": 0.43
+        "injuries": 0.49
       },
       "ratings": {
         "margin_rating": -4.71,
@@ -520,14 +520,14 @@
       "rank": 22,
       "team": "NO",
       "name": "New Orleans Saints",
-      "power": -2.85,
+      "power": -2.78,
       "record": "3-7",
       "point_diff": -42,
       "components": {
         "results_margin": -2.85,
         "offense": -0.75,
         "quarterback": 0.69,
-        "injuries": 0.05
+        "injuries": 0.12
       },
       "ratings": {
         "margin_rating": -3.65,
@@ -544,14 +544,14 @@
       "rank": 23,
       "team": "BAL",
       "name": "Baltimore Ravens",
-      "power": -3.5,
+      "power": -3.43,
       "record": "4-7",
       "point_diff": -52,
       "components": {
         "results_margin": -3.77,
         "offense": -0.35,
         "quarterback": 0.61,
-        "injuries": 0.02
+        "injuries": 0.08
       },
       "ratings": {
         "margin_rating": -4.83,
@@ -568,14 +568,14 @@
       "rank": 24,
       "team": "NE",
       "name": "New England Patriots",
-      "power": -3.77,
+      "power": -3.7,
       "record": "5-5",
       "point_diff": -21,
       "components": {
         "results_margin": -0.16,
         "offense": 0.26,
         "quarterback": -2.0,
-        "injuries": -1.87
+        "injuries": -1.8
       },
       "ratings": {
         "margin_rating": -0.21,
@@ -592,14 +592,14 @@
       "rank": 25,
       "team": "ATL",
       "name": "Atlanta Falcons",
-      "power": -4.83,
+      "power": -4.77,
       "record": "3-7",
       "point_diff": -57,
       "components": {
         "results_margin": -2.4,
         "offense": -0.98,
         "quarterback": 0.2,
-        "injuries": -1.65
+        "injuries": -1.59
       },
       "ratings": {
         "margin_rating": -3.07,
@@ -616,14 +616,14 @@
       "rank": 26,
       "team": "IND",
       "name": "Indianapolis Colts",
-      "power": -5.77,
+      "power": -5.6,
       "record": "3-8",
       "point_diff": -86,
       "components": {
         "results_margin": -4.9,
         "offense": -1.75,
         "quarterback": 0.58,
-        "injuries": 0.3
+        "injuries": 0.47
       },
       "ratings": {
         "margin_rating": -6.27,
@@ -634,20 +634,20 @@
       "alt_qb": "D.Jones",
       "starter_prob": 1.0,
       "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.53
+      "injury_starters_newly_lost": 0.41
     },
     {
       "rank": 27,
       "team": "PHI",
       "name": "Philadelphia Eagles",
-      "power": -6.17,
+      "power": -6.11,
       "record": "4-7",
       "point_diff": -69,
       "components": {
         "results_margin": -3.76,
         "offense": -1.56,
         "quarterback": -1.62,
-        "injuries": 0.77
+        "injuries": 0.83
       },
       "ratings": {
         "margin_rating": -4.81,
@@ -664,14 +664,14 @@
       "rank": 28,
       "team": "LV",
       "name": "Las Vegas Raiders",
-      "power": -6.54,
+      "power": -6.48,
       "record": "4-7",
       "point_diff": -52,
       "components": {
         "results_margin": -2.5,
         "offense": 0.07,
         "quarterback": -2.75,
-        "injuries": -1.36
+        "injuries": -1.3
       },
       "ratings": {
         "margin_rating": -3.2,
@@ -688,14 +688,14 @@
       "rank": 29,
       "team": "MIA",
       "name": "Miami Dolphins",
-      "power": -6.82,
+      "power": -6.76,
       "record": "1-9",
       "point_diff": -93,
       "components": {
         "results_margin": -4.57,
         "offense": -1.25,
         "quarterback": -0.97,
-        "injuries": -0.03
+        "injuries": 0.03
       },
       "ratings": {
         "margin_rating": -5.85,
@@ -712,14 +712,14 @@
       "rank": 30,
       "team": "TEN",
       "name": "Tennessee Titans",
-      "power": -7.44,
+      "power": -7.38,
       "record": "1-9",
       "point_diff": -93,
       "components": {
         "results_margin": -6.48,
         "offense": -1.03,
         "quarterback": 0.56,
-        "injuries": -0.49
+        "injuries": -0.43
       },
       "ratings": {
         "margin_rating": -8.29,
@@ -736,14 +736,14 @@
       "rank": 31,
       "team": "ARI",
       "name": "Arizona Cardinals",
-      "power": -7.5,
+      "power": -7.44,
       "record": "3-8",
       "point_diff": -132,
       "components": {
         "results_margin": -6.15,
         "offense": -0.65,
         "quarterback": -1.26,
-        "injuries": 0.56
+        "injuries": 0.63
       },
       "ratings": {
         "margin_rating": -7.88,
@@ -760,14 +760,14 @@
       "rank": 32,
       "team": "LAC",
       "name": "Los Angeles Chargers",
-      "power": -12.18,
+      "power": -12.12,
       "record": "1-9",
       "point_diff": -98,
       "components": {
         "results_margin": -6.02,
         "offense": -1.8,
         "quarterback": -3.48,
-        "injuries": -0.88
+        "injuries": -0.82
       },
       "ratings": {
         "margin_rating": -7.71,
