@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 13,
-  "postseason": false,
+  "postseason": true,
   "ap": {
     "Georgia": 1,
     "Utah": 2,
@@ -29,7 +29,33 @@
     "Ole Miss": 24,
     "Auburn": 25
   },
-  "cfp": null,
+  "cfp": {
+    "Georgia": 1,
+    "Utah": 2,
+    "Texas": 3,
+    "Notre Dame": 4,
+    "Tennessee": 5,
+    "Alabama": 6,
+    "Miami": 7,
+    "Wake Forest": 8,
+    "UCLA": 9,
+    "BYU": 10,
+    "Texas Tech": 11,
+    "Oregon": 12,
+    "Iowa": 13,
+    "Indiana": 14,
+    "USC": 15,
+    "Arizona": 16,
+    "Oklahoma": 17,
+    "Houston": 18,
+    "Louisville": 19,
+    "Florida": 20,
+    "Ohio State": 21,
+    "Ole Miss": 22,
+    "Missouri": 23,
+    "Washington": 24,
+    "Nebraska": 25
+  },
   "fpi": {
     "Georgia": 1,
     "Notre Dame": 2,

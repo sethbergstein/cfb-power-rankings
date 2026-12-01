@@ -2,8 +2,8 @@
   "mode": "static",
   "season": 2026,
   "week": 13,
-  "postseason": false,
-  "label": "2026 \u00b7 week 13",
-  "as_of": "2026-11-29T20:02:23Z",
-  "updated": "2026-11-29"
+  "postseason": true,
+  "label": "2026 postseason",
+  "as_of": "2026-12-01T01:17:54Z",
+  "updated": "2026-12-01"
 }
