@@ -4,7 +4,7 @@
   "week": 13,
   "postseason": false,
   "label": "2026 \u00b7 week 13",
-  "as_of": "2026-12-03T14:38:55Z",
+  "as_of": "2026-12-04T20:26:01Z",
   "rows": [
     {
       "school": "Georgia",
@@ -33,7 +33,7 @@
       "abbreviation": "UGA",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 1,
       "power_score": 2.5587231162600137
@@ -65,7 +65,7 @@
       "abbreviation": "TEX",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 4,
       "power_score": 1.8499286636859245
@@ -97,7 +97,7 @@
       "abbreviation": "ND",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 2,
       "power_score": 2.142541918517232
@@ -129,7 +129,7 @@
       "abbreviation": "MIA",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 5,
       "power_score": 1.752136096953983
@@ -161,7 +161,7 @@
       "abbreviation": "UTAH",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 10,
       "power_score": 1.6112033740109384
@@ -193,7 +193,7 @@
       "abbreviation": "TENN",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 8,
       "power_score": 1.69080859317967
@@ -225,7 +225,7 @@
       "abbreviation": "ALA",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 7,
       "power_score": 1.6964571428554498
@@ -257,7 +257,7 @@
       "abbreviation": "TTU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": 2.0,
       "power_rank": 17,
       "power_score": 1.2358956805501695
@@ -289,7 +289,7 @@
       "abbreviation": "OSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 3,
       "power_score": 1.8721501413413064
@@ -321,7 +321,7 @@
       "abbreviation": "IU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 13,
       "power_score": 1.4142944722494797
@@ -353,7 +353,7 @@
       "abbreviation": "WAKE",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 6,
       "power_score": 1.7237306930172451
@@ -385,7 +385,7 @@
       "abbreviation": "BYU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 18,
       "power_score": 1.2316667060938424
@@ -417,7 +417,7 @@
       "abbreviation": "IOWA",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 11,
       "power_score": 1.4322212742503195
@@ -449,7 +449,7 @@
       "abbreviation": "USC",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 14,
       "power_score": 1.319455291837905
@@ -481,7 +481,7 @@
       "abbreviation": "ORE",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 16,
       "power_score": 1.2613040952396837
@@ -513,7 +513,7 @@
       "abbreviation": "MISS",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 12,
       "power_score": 1.4321347902843065
@@ -545,7 +545,7 @@
       "abbreviation": "OU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 19,
       "power_score": 1.1619022273873658
@@ -577,7 +577,7 @@
       "abbreviation": "FLA",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 25,
       "power_score": 0.8976696642303196
@@ -609,7 +609,7 @@
       "abbreviation": "UCLA",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 21,
       "power_score": 0.9874977719086552
@@ -641,7 +641,7 @@
       "abbreviation": "LSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 9,
       "power_score": 1.6760911550179487
@@ -673,7 +673,7 @@
       "abbreviation": "UK",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 33,
       "power_score": 0.7105145721669286
@@ -705,7 +705,7 @@
       "abbreviation": "HOU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 30,
       "power_score": 0.7763749711950633
@@ -737,7 +737,7 @@
       "abbreviation": "AUB",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 22,
       "power_score": 0.977608249915275
@@ -769,7 +769,7 @@
       "abbreviation": "ARIZ",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 24,
       "power_score": 0.9256703676324364
@@ -801,7 +801,7 @@
       "abbreviation": "WASH",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 32,
       "power_score": 0.739674097479494
@@ -833,7 +833,7 @@
       "abbreviation": "MIZ",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 26,
       "power_score": 0.8663143862863729
@@ -865,7 +865,7 @@
       "abbreviation": "BOIS",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 42,
       "power_score": 0.5510998070320123
@@ -897,7 +897,7 @@
       "abbreviation": "WIS",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 23,
       "power_score": 0.9428483660570388
@@ -929,7 +929,7 @@
       "abbreviation": "LOU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 15,
       "power_score": 1.2893875152758605
@@ -961,7 +961,7 @@
       "abbreviation": "UTSA",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 62,
       "power_score": 0.0859615075070011
@@ -993,7 +993,7 @@
       "abbreviation": "LIB",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 28,
       "power_score": 0.8268248816826125
@@ -1025,7 +1025,7 @@
       "abbreviation": "UNM",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 41,
       "power_score": 0.5512870575283663
@@ -1057,7 +1057,7 @@
       "abbreviation": "CLEM",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 55,
       "power_score": 0.2165687259099734
@@ -1089,7 +1089,7 @@
       "abbreviation": "JMU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 39,
       "power_score": 0.5912027867707708
@@ -1121,7 +1121,7 @@
       "abbreviation": "NU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 29,
       "power_score": 0.8259738656231508
@@ -1153,7 +1153,7 @@
       "abbreviation": "NEB",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 20,
       "power_score": 1.0471432895847173
@@ -1185,7 +1185,7 @@
       "abbreviation": "STAN",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 90,
       "power_score": -0.3938832039133015
@@ -1217,7 +1217,7 @@
       "abbreviation": "OKST",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 27,
       "power_score": 0.8424309767621626
@@ -1249,7 +1249,7 @@
       "abbreviation": "NDSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 75,
       "power_score": -0.0726788501710354
@@ -1281,7 +1281,7 @@
       "abbreviation": "SC",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 37,
       "power_score": 0.6233773878064934
@@ -1313,7 +1313,7 @@
       "abbreviation": "TOL",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 77,
       "power_score": -0.0850021807752039
@@ -1345,7 +1345,7 @@
       "abbreviation": "LT",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 56,
       "power_score": 0.2057601483848854
@@ -1377,7 +1377,7 @@
       "abbreviation": "SMU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 48,
       "power_score": 0.3897272237563683
@@ -1409,7 +1409,7 @@
       "abbreviation": "ILL",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 49,
       "power_score": 0.3740447374052131
@@ -1441,7 +1441,7 @@
       "abbreviation": "UVA",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 46,
       "power_score": 0.4340095286118703
@@ -1473,7 +1473,7 @@
       "abbreviation": "DUKE",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 35,
       "power_score": 0.6484741291018454
@@ -1505,7 +1505,7 @@
       "abbreviation": "TA&M",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 43,
       "power_score": 0.5480396320063855
@@ -1537,7 +1537,7 @@
       "abbreviation": "PSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 36,
       "power_score": 0.6451742827273488
@@ -1569,7 +1569,7 @@
       "abbreviation": "UNT",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 52,
       "power_score": 0.2355826980637084
@@ -1601,7 +1601,7 @@
       "abbreviation": "UNC",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 34,
       "power_score": 0.692690284454462
@@ -1633,7 +1633,7 @@
       "abbreviation": "UL",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 74,
       "power_score": -0.0606182731057715
@@ -1665,7 +1665,7 @@
       "abbreviation": "BAY",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 31,
       "power_score": 0.7528194572009476
@@ -1697,7 +1697,7 @@
       "abbreviation": "MICH",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 51,
       "power_score": 0.23965623225854
@@ -1729,7 +1729,7 @@
       "abbreviation": "MINN",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 83,
       "power_score": -0.2303935202008646
@@ -1761,7 +1761,7 @@
       "abbreviation": "GASO",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 38,
       "power_score": 0.6149673286978565
@@ -1793,7 +1793,7 @@
       "abbreviation": "WMU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 89,
       "power_score": -0.3708642597215997
@@ -1825,7 +1825,7 @@
       "abbreviation": "JXST",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 79,
       "power_score": -0.1903697806686983
@@ -1857,7 +1857,7 @@
       "abbreviation": "TXST",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 44,
       "power_score": 0.5071449414531134
@@ -1889,7 +1889,7 @@
       "abbreviation": "ASU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 54,
       "power_score": 0.2211727741898989
@@ -1921,7 +1921,7 @@
       "abbreviation": "ISU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 60,
       "power_score": 0.1083762371698042
@@ -1953,7 +1953,7 @@
       "abbreviation": "MEM",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 57,
       "power_score": 0.1919834338314868
@@ -1985,7 +1985,7 @@
       "abbreviation": "MSST",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 63,
       "power_score": 0.0640831489925809
@@ -2017,7 +2017,7 @@
       "abbreviation": "AF",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 64,
       "power_score": 0.0484830170416397
@@ -2049,7 +2049,7 @@
       "abbreviation": "UNLV",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 86,
       "power_score": -0.3398139417281247
@@ -2081,7 +2081,7 @@
       "abbreviation": "UCF",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 61,
       "power_score": 0.0865178832992839
@@ -2113,7 +2113,7 @@
       "abbreviation": "BUF",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 110,
       "power_score": -0.8188419522063171
@@ -2145,7 +2145,7 @@
       "abbreviation": "FAU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 67,
       "power_score": -0.0032520478031996
@@ -2177,7 +2177,7 @@
       "abbreviation": "ARK",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 50,
       "power_score": 0.2574004423203339
@@ -2209,7 +2209,7 @@
       "abbreviation": "M-OH",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 97,
       "power_score": -0.5716830895519529
@@ -2241,7 +2241,7 @@
       "abbreviation": "VAN",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 66,
       "power_score": 0.0012040968104098
@@ -2273,7 +2273,7 @@
       "abbreviation": "WVU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 69,
       "power_score": -0.0344358660287614
@@ -2305,7 +2305,7 @@
       "abbreviation": "ORST",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 45,
       "power_score": 0.4413118731469263
@@ -2337,7 +2337,7 @@
       "abbreviation": "CIN",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 71,
       "power_score": -0.0436891438800416
@@ -2369,7 +2369,7 @@
       "abbreviation": "PITT",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 70,
       "power_score": -0.0418489720809305
@@ -2401,7 +2401,7 @@
       "abbreviation": "TCU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 47,
       "power_score": 0.4132656298349136
@@ -2433,7 +2433,7 @@
       "abbreviation": "NCSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 78,
       "power_score": -0.1369803441219308
@@ -2465,7 +2465,7 @@
       "abbreviation": "OHIO",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 98,
       "power_score": -0.5920160343628943
@@ -2497,7 +2497,7 @@
       "abbreviation": "FSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 58,
       "power_score": 0.1515858639797978
@@ -2529,7 +2529,7 @@
       "abbreviation": "VT",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 80,
       "power_score": -0.203346445477859
@@ -2561,7 +2561,7 @@
       "abbreviation": "ECU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 103,
       "power_score": -0.670011887488502
@@ -2593,7 +2593,7 @@
       "abbreviation": "COLO",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 59,
       "power_score": 0.1167483091757271
@@ -2625,7 +2625,7 @@
       "abbreviation": "ARMY",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 87,
       "power_score": -0.3401010139794074
@@ -2657,7 +2657,7 @@
       "abbreviation": "TLSA",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 53,
       "power_score": 0.2231374980810342
@@ -2689,7 +2689,7 @@
       "abbreviation": "USF",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 84,
       "power_score": -0.3248218042296317
@@ -2721,7 +2721,7 @@
       "abbreviation": "SYR",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 73,
       "power_score": -0.0557979850788698
@@ -2753,7 +2753,7 @@
       "abbreviation": "SDSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 102,
       "power_score": -0.6610245877612827
@@ -2785,7 +2785,7 @@
       "abbreviation": "USA",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 106,
       "power_score": -0.7852591773618096
@@ -2817,7 +2817,7 @@
       "abbreviation": "CONN",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 76,
       "power_score": -0.0813360819607831
@@ -2849,7 +2849,7 @@
       "abbreviation": "BC",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 93,
       "power_score": -0.5105444381933278
@@ -2881,7 +2881,7 @@
       "abbreviation": "MSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 65,
       "power_score": 0.002556610063489
@@ -2913,7 +2913,7 @@
       "abbreviation": "MRSH",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 113,
       "power_score": -0.9439833850571862
@@ -2945,7 +2945,7 @@
       "abbreviation": "UAB",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 95,
       "power_score": -0.5391137681917797
@@ -2977,7 +2977,7 @@
       "abbreviation": "APP",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 108,
       "power_score": -0.8039993936088768
@@ -3009,7 +3009,7 @@
       "abbreviation": "FRES",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 88,
       "power_score": -0.3534784214751064
@@ -3041,7 +3041,7 @@
       "abbreviation": "MD",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 68,
       "power_score": -0.02484159610187
@@ -3073,7 +3073,7 @@
       "abbreviation": "PUR",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 81,
       "power_score": -0.2053742367727354
@@ -3105,7 +3105,7 @@
       "abbreviation": "KSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 72,
       "power_score": -0.0490096791621415
@@ -3137,7 +3137,7 @@
       "abbreviation": "KENN",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 99,
       "power_score": -0.6126071215904203
@@ -3169,7 +3169,7 @@
       "abbreviation": "TULN",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 105,
       "power_score": -0.7777843264340741
@@ -3201,7 +3201,7 @@
       "abbreviation": "CMU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 111,
       "power_score": -0.8330315412583411
@@ -3233,7 +3233,7 @@
       "abbreviation": "USU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 85,
       "power_score": -0.3328993066931546
@@ -3265,7 +3265,7 @@
       "abbreviation": "MTSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 114,
       "power_score": -0.9486377190951736
@@ -3297,7 +3297,7 @@
       "abbreviation": "KU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 40,
       "power_score": 0.5599654126604128
@@ -3329,7 +3329,7 @@
       "abbreviation": "NAVY",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 82,
       "power_score": -0.2212906763081773
@@ -3361,7 +3361,7 @@
       "abbreviation": "WYO",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 101,
       "power_score": -0.660260355005853
@@ -3393,7 +3393,7 @@
       "abbreviation": "GT",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 92,
       "power_score": -0.4621232301329341
@@ -3425,7 +3425,7 @@
       "abbreviation": "DEL",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 96,
       "power_score": -0.5682339259341439
@@ -3457,7 +3457,7 @@
       "abbreviation": "CAL",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 104,
       "power_score": -0.7358208819899428
@@ -3489,7 +3489,7 @@
       "abbreviation": "MASS",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 122,
       "power_score": -1.1454507886422352
@@ -3521,7 +3521,7 @@
       "abbreviation": "NEV",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 109,
       "power_score": -0.8071440066741016
@@ -3553,7 +3553,7 @@
       "abbreviation": "FIU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 107,
       "power_score": -0.7887520078570247
@@ -3585,7 +3585,7 @@
       "abbreviation": "CCU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 119,
       "power_score": -1.0931814325808358
@@ -3617,7 +3617,7 @@
       "abbreviation": "RUTG",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 100,
       "power_score": -0.6273722647566111
@@ -3649,7 +3649,7 @@
       "abbreviation": "WKU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 116,
       "power_score": -0.9661648659081492
@@ -3681,7 +3681,7 @@
       "abbreviation": "ARST",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 112,
       "power_score": -0.8610640369274103
@@ -3713,7 +3713,7 @@
       "abbreviation": "GAST",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 94,
       "power_score": -0.5249920525734432
@@ -3745,7 +3745,7 @@
       "abbreviation": "SJSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 120,
       "power_score": -1.0968568323592491
@@ -3777,7 +3777,7 @@
       "abbreviation": "WSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 91,
       "power_score": -0.4241829757059983
@@ -3809,7 +3809,7 @@
       "abbreviation": "TROY",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 124,
       "power_score": -1.1561231312615592
@@ -3841,7 +3841,7 @@
       "abbreviation": "USM",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 123,
       "power_score": -1.1537959879287736
@@ -3873,7 +3873,7 @@
       "abbreviation": "EMU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 128,
       "power_score": -1.4271560790092297
@@ -3905,7 +3905,7 @@
       "abbreviation": "MOST",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 125,
       "power_score": -1.204407639970948
@@ -3937,7 +3937,7 @@
       "abbreviation": "HAW",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 117,
       "power_score": -0.9954748201426552
@@ -3969,7 +3969,7 @@
       "abbreviation": "ODU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 121,
       "power_score": -1.119633518448629
@@ -4001,7 +4001,7 @@
       "abbreviation": "CSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 130,
       "power_score": -1.4730979224130454
@@ -4033,7 +4033,7 @@
       "abbreviation": "RICE",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 115,
       "power_score": -0.9572401282814984
@@ -4065,7 +4065,7 @@
       "abbreviation": "BGSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 127,
       "power_score": -1.352330197072304
@@ -4097,7 +4097,7 @@
       "abbreviation": "BALL",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 129,
       "power_score": -1.4306521208822822
@@ -4129,7 +4129,7 @@
       "abbreviation": "TEM",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 118,
       "power_score": -1.0581519461311382
@@ -4161,7 +4161,7 @@
       "abbreviation": "KENT",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 137,
       "power_score": -1.8525582783442205
@@ -4193,7 +4193,7 @@
       "abbreviation": "NMSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 126,
       "power_score": -1.2806372600192997
@@ -4225,7 +4225,7 @@
       "abbreviation": "AKR",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 132,
       "power_score": -1.5687159234912702
@@ -4257,7 +4257,7 @@
       "abbreviation": "ULM",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 131,
       "power_score": -1.5061748961707204
@@ -4289,7 +4289,7 @@
       "abbreviation": "SAC",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 136,
       "power_score": -1.812795838847028
@@ -4321,7 +4321,7 @@
       "abbreviation": "NIU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 134,
       "power_score": -1.696515941330998
@@ -4353,7 +4353,7 @@
       "abbreviation": "CLT",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 135,
       "power_score": -1.7033667908714931
@@ -4385,7 +4385,7 @@
       "abbreviation": "SHSU",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 133,
       "power_score": -1.6348451031699165
@@ -4417,7 +4417,7 @@
       "abbreviation": "UTEP",
       "season": 2026,
       "week": 13,
-      "as_of": "2026-12-03T14:39:12Z",
+      "as_of": "2026-12-04T20:26:14Z",
       "check_flags": null,
       "power_rank": 138,
       "power_score": -2.1040193013716446
