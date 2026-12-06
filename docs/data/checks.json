@@ -26,10 +26,10 @@
           "kind": "invariant",
           "severity": "warning",
           "teams": [
-            "Oregon over UCLA",
             "LSU over Kentucky",
-            "Ohio State over USC",
-            "Ole Miss over Oklahoma"
+            "Ohio State over Oregon",
+            "Ole Miss over Oklahoma",
+            "Miami over Wake Forest"
           ],
           "message": "Winner with no more losses than the loser is ranked 1-3 spots behind that loser in the poll top 25."
         }
