@@ -6,7 +6,7 @@
       "invariant_warnings": 0,
       "kind": "power",
       "season": 2026,
-      "week": 14
+      "week": 15
     },
     {
       "violations": [
@@ -38,7 +38,7 @@
       "invariant_warnings": 2,
       "kind": "poll",
       "season": 2026,
-      "week": 14
+      "week": 15
     }
   ],
   "health_errors": 0,

@@ -1,11 +1,11 @@
 {
-  "revision": "20261211052742",
+  "revision": "20261212052001",
   "exported": {
     "season": 2026,
-    "week": 14,
+    "week": 15,
     "postseason": true,
     "label": "2026 postseason",
-    "power_path": "/home/runner/work/cfb-power-rankings/cfb-power-rankings/output/bcpi_power_2026_week14.csv",
-    "poll_path": "/home/runner/work/cfb-power-rankings/cfb-power-rankings/output/bcpi_poll_2026_week14.csv"
+    "power_path": "/home/runner/work/cfb-power-rankings/cfb-power-rankings/output/bcpi_power_2026_week15.csv",
+    "poll_path": "/home/runner/work/cfb-power-rankings/cfb-power-rankings/output/bcpi_poll_2026_week15.csv"
   }
 }
