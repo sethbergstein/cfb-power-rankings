@@ -1,33 +1,33 @@
 team,rank,pd,o,e,qb_exp,qb_qual,inj_new_loss,power,starter,alt_qb,p_starter,qb_note,record,pt_diff
-SF,1,8.847,0.145,-0.023,-0.006,0.027,0.0,10.604,B.Purdy,B.Purdy,1.0,played week 14; next report not out,12-1,138
-KC,2,6.296,0.081,-0.061,0.026,0.006,0.0,7.196,P.Mahomes,P.Mahomes,1.0,played week 14; next report not out,9-4,102
-JAX,3,7.31,0.048,-0.059,0.004,0.0,0.0,7.147,T.Lawrence,T.Lawrence,1.0,last game QB,8-4,119
-BUF,4,7.407,0.073,-0.025,0.004,0.001,0.678,7.127,J.Allen,J.Allen,1.0,last game QB,10-2,106
-CIN,5,5.016,0.073,0.006,0.031,0.016,0.0,6.239,J.Burrow,J.Burrow,1.0,played week 14; next report not out,9-4,86
-CHI,6,6.085,0.026,-0.039,0.043,0.004,0.0,6.044,C.Williams,C.Williams,1.0,played week 14; next report not out,11-2,93
-SEA,7,6.595,-0.004,-0.089,0.055,-0.002,0.0,5.807,S.Darnold,S.Darnold,1.0,played week 14; next report not out,8-5,99
-DET,8,4.21,0.087,0.036,0.004,0.001,0.0,5.489,J.Goff,J.Goff,1.0,played week 14; next report not out,10-3,79
-MIN,9,4.266,-0.055,-0.078,0.153,0.03,0.0,4.021,K.Cousins,K.Cousins,1.0,played week 14; next report not out,10-3,53
-LA,10,3.226,0.031,-0.067,0.004,0.0,0.0,3.626,M.Stafford,M.Stafford,1.0,played week 14; next report not out,7-6,52
-DEN,11,3.282,-0.007,-0.039,0.002,0.0,0.0,2.916,B.Nix,B.Nix,1.0,played week 14; next report not out,10-3,37
-HOU,12,1.415,0.015,0.005,0.01,0.006,0.0,2.034,C.Stroud,C.Stroud,1.0,played week 14; next report not out,5-8,34
-CAR,13,0.066,0.061,0.041,-0.0,-0.001,0.0,1.72,B.Young,B.Young,1.0,played week 14; next report not out,7-6,7
-TB,14,0.619,-0.035,-0.049,0.147,0.004,0.0,1.12,B.Mayfield,B.Mayfield,1.0,played week 14; next report not out,5-8,5
-DAL,15,-1.855,0.073,0.1,0.008,0.001,0.0,0.517,D.Prescott,D.Prescott,1.0,last game QB,5-8,-2
-NE,16,2.064,0.014,0.002,-0.207,-0.065,0.0,0.267,T.DeVito,T.DeVito,1.0,played week 14; next report not out,7-6,5
-GB,17,1.191,-0.004,-0.034,0.012,0.003,1.854,-0.211,J.Love,J.Love,1.0,last game QB,7-5,5
-PIT,18,2.284,-0.022,-0.033,-0.361,-0.054,0.13,-1.02,M.Rudolph,M.Rudolph,1.0,last game QB,8-4,38
-WAS,19,-2.39,-0.019,0.009,-0.004,0.007,0.0,-1.661,J.Daniels,J.Daniels,1.0,played week 14; next report not out,6-6-1,-19
-NYJ,20,-3.368,-0.013,0.026,0.102,0.01,0.0,-1.694,G.Smith,G.Smith,1.0,played week 14; next report not out,4-9,-48
-NYG,21,-2.298,-0.016,0.015,-0.156,-0.019,0.0,-2.737,J.McCarthy,J.McCarthy,1.0,played week 14; next report not out,7-5-1,-22
-ATL,22,-4.345,-0.058,0.009,0.266,-0.018,0.0,-2.918,A.Dalton,A.Dalton,1.0,played week 14; next report not out,3-10,-93
-BAL,23,-4.304,-0.017,0.015,0.145,-0.044,0.0,-3.123,J.Brissett,J.Brissett,1.0,played week 14; next report not out,4-9,-56
-CLE,24,-0.965,-0.03,-0.025,-0.345,-0.034,0.0,-3.192,S.Sanders,S.Sanders,1.0,played week 14; next report not out,8-5,-4
-NO,25,-5.047,-0.039,0.036,-0.068,-0.042,0.0,-5.221,S.Rattler,S.Rattler,1.0,played week 14; next report not out,3-10,-82
-TEN,26,-7.42,-0.031,0.084,0.003,-0.0,0.0,-5.901,C.Ward,C.Ward,1.0,played week 14; next report not out,2-11,-110
-LAC,27,-6.693,-0.086,0.024,0.073,0.004,0.0,-5.957,J.Herbert,J.Herbert,1.0,played week 14; next report not out,2-11,-108
-LV,28,-4.236,-0.007,0.071,-0.534,-0.02,0.0,-6.087,F.Mendoza,F.Mendoza,1.0,played week 14; next report not out,5-8,-72
-IND,29,-4.806,-0.076,0.013,-0.423,0.018,0.0,-6.709,A.Richardson,A.Richardson,1.0,played week 14; next report not out,4-9,-63
-MIA,30,-7.238,-0.071,0.029,-0.167,-0.025,0.0,-7.822,K.McCord,K.McCord,1.0,played week 14; next report not out,1-12,-141
-PHI,31,-7.312,-0.097,0.046,-0.288,-0.011,0.0,-8.808,J.Milton,J.Milton,1.0,played week 14; next report not out,4-9,-97
-ARI,32,-7.902,-0.041,0.055,-0.518,0.027,0.0,-8.811,K.Slovis,K.Slovis,1.0,last game QB,4-9,-141
+SF,1,8.834,0.145,-0.023,-0.006,0.027,0.0,10.522,B.Purdy,B.Purdy,1.0,played week 14; next report not out,12-1,138
+BUF,2,7.257,0.085,-0.008,0.004,0.001,0.0,7.776,J.Allen,J.Allen,1.0,played week 14; next report not out,11-2,109
+JAX,3,8.088,0.046,-0.071,0.004,0.0,0.0,7.641,T.Lawrence,T.Lawrence,1.0,played week 14; next report not out,9-4,137
+KC,4,6.292,0.079,-0.062,0.026,0.006,0.0,7.094,P.Mahomes,P.Mahomes,1.0,played week 14; next report not out,9-4,102
+CIN,5,4.964,0.074,0.008,0.031,0.016,0.0,6.138,J.Burrow,J.Burrow,1.0,played week 14; next report not out,9-4,86
+CHI,6,6.132,0.026,-0.039,0.043,0.004,0.0,6.008,C.Williams,C.Williams,1.0,played week 14; next report not out,11-2,93
+SEA,7,6.588,-0.005,-0.089,0.055,-0.002,0.0,5.723,S.Darnold,S.Darnold,1.0,played week 14; next report not out,8-5,99
+DET,8,4.198,0.085,0.034,0.004,0.001,0.0,5.374,J.Goff,J.Goff,1.0,played week 14; next report not out,10-3,79
+MIN,9,4.272,-0.057,-0.081,0.153,0.03,0.0,3.906,K.Cousins,K.Cousins,1.0,played week 14; next report not out,10-3,53
+LA,10,3.225,0.028,-0.069,0.004,0.0,0.0,3.502,M.Stafford,M.Stafford,1.0,played week 14; next report not out,7-6,52
+DEN,11,3.283,-0.007,-0.038,0.002,0.0,0.0,2.858,B.Nix,B.Nix,1.0,played week 14; next report not out,10-3,37
+HOU,12,1.419,0.014,0.005,0.01,0.006,0.0,1.946,C.Stroud,C.Stroud,1.0,played week 14; next report not out,5-8,34
+GB,13,1.344,0.014,-0.023,0.012,0.003,0.0,1.836,J.Love,J.Love,1.0,played week 14; next report not out,7-6,2
+CAR,14,0.066,0.06,0.039,-0.0,-0.001,0.0,1.627,B.Young,B.Young,1.0,played week 14; next report not out,7-6,7
+TB,15,0.567,-0.035,-0.049,0.147,0.004,0.0,0.997,B.Mayfield,B.Mayfield,1.0,played week 14; next report not out,5-8,5
+DAL,16,-1.835,0.072,0.098,0.008,0.001,0.0,0.434,D.Prescott,D.Prescott,1.0,last game QB,5-8,-2
+NE,17,2.059,0.012,0.001,-0.207,-0.065,0.0,0.149,T.DeVito,T.DeVito,1.0,played week 14; next report not out,7-6,5
+WAS,18,-2.378,-0.019,0.009,-0.004,0.007,0.0,-1.735,J.Daniels,J.Daniels,1.0,played week 14; next report not out,6-6-1,-19
+NYJ,19,-3.361,-0.015,0.024,0.102,0.01,0.0,-1.806,G.Smith,G.Smith,1.0,played week 14; next report not out,4-9,-48
+PIT,20,1.501,-0.034,-0.035,-0.361,-0.054,0.0,-1.821,M.Rudolph,M.Rudolph,1.0,played week 14; next report not out,8-5,20
+NYG,21,-2.242,-0.016,0.015,-0.156,-0.019,0.0,-2.758,J.McCarthy,J.McCarthy,1.0,played week 14; next report not out,7-5-1,-22
+ATL,22,-4.402,-0.059,0.008,0.266,-0.018,0.0,-3.05,A.Dalton,A.Dalton,1.0,played week 14; next report not out,3-10,-93
+BAL,23,-4.266,-0.017,0.014,0.145,-0.044,0.0,-3.179,J.Brissett,J.Brissett,1.0,played week 14; next report not out,4-9,-56
+CLE,24,-1.026,-0.029,-0.024,-0.345,-0.034,0.0,-3.303,S.Sanders,S.Sanders,1.0,played week 14; next report not out,8-5,-4
+NO,25,-5.097,-0.04,0.036,-0.068,-0.042,0.0,-5.348,S.Rattler,S.Rattler,1.0,played week 14; next report not out,3-10,-82
+TEN,26,-7.308,-0.03,0.084,0.003,-0.0,0.0,-5.866,C.Ward,C.Ward,1.0,played week 14; next report not out,2-11,-110
+LAC,27,-6.702,-0.087,0.024,0.073,0.004,0.0,-6.06,J.Herbert,J.Herbert,1.0,played week 14; next report not out,2-11,-108
+LV,28,-4.253,-0.008,0.07,-0.534,-0.02,0.0,-6.197,F.Mendoza,F.Mendoza,1.0,played week 14; next report not out,5-8,-72
+IND,29,-4.785,-0.075,0.013,-0.423,0.018,0.0,-6.752,A.Richardson,A.Richardson,1.0,played week 14; next report not out,4-9,-63
+MIA,30,-7.244,-0.072,0.028,-0.167,-0.025,0.0,-7.921,K.McCord,K.McCord,1.0,played week 14; next report not out,1-12,-141
+PHI,31,-7.297,-0.096,0.046,-0.288,-0.011,0.0,-8.855,J.Milton,J.Milton,1.0,played week 14; next report not out,4-9,-97
+ARI,32,-7.894,-0.041,0.055,-0.518,0.027,0.0,-8.88,K.Slovis,K.Slovis,1.0,last game QB,4-9,-141
