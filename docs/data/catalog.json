@@ -1,6 +1,13 @@
 {
-  "default": "2026-week15",
+  "default": "2026-postseason",
   "snapshots": [
+    {
+      "id": "2026-postseason",
+      "season": 2026,
+      "week": 17,
+      "postseason": true,
+      "label": "2026 postseason"
+    },
     {
       "id": "2026-week15",
       "season": 2026,
