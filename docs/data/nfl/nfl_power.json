@@ -1,9 +1,9 @@
 {
   "meta": {
     "season": 2026,
-    "through_week": 15,
+    "through_week": 16,
     "injury_report_week": 16,
-    "generated_utc": "2026-12-24T18:23Z",
+    "generated_utc": "2026-12-25T18:25Z",
     "engine": "nfl power engine v2",
     "units": "points vs an average team on a neutral field",
     "home_field": 1.45,
@@ -16,14 +16,14 @@
       "rank": 1,
       "team": "SF",
       "name": "San Francisco 49ers",
-      "power": 9.97,
+      "power": 10.23,
       "record": "13-1",
       "point_diff": 148,
       "components": {
         "results_margin": 6.53,
         "offense": 2.68,
         "quarterback": 0.67,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
         "margin_rating": 8.36,
@@ -40,43 +40,43 @@
       "rank": 2,
       "team": "BUF",
       "name": "Buffalo Bills",
-      "power": 8.36,
+      "power": 7.8,
       "record": "12-2",
       "point_diff": 115,
       "components": {
-        "results_margin": 6.04,
-        "offense": 1.88,
+        "results_margin": 6.03,
+        "offense": 1.89,
         "quarterback": 0.35,
-        "injuries": 0.1
+        "injuries": -0.47
       },
       "ratings": {
-        "margin_rating": 7.73,
-        "offense_epa_per_play": 0.096,
+        "margin_rating": 7.71,
+        "offense_epa_per_play": 0.097,
         "defense_epa_allowed_per_play": 0.005
       },
       "starter": "J.Allen",
       "alt_qb": "J.Allen",
       "starter_prob": 1.0,
       "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
+      "injury_starters_newly_lost": 0.92
     },
     {
       "rank": 3,
       "team": "JAX",
       "name": "Jacksonville Jaguars",
-      "power": 6.88,
+      "power": 7.15,
       "record": "10-4",
       "point_diff": 143,
       "components": {
-        "results_margin": 6.23,
-        "offense": 0.61,
+        "results_margin": 6.22,
+        "offense": 0.64,
         "quarterback": -0.05,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
-        "margin_rating": 7.98,
-        "offense_epa_per_play": 0.031,
-        "defense_epa_allowed_per_play": -0.087
+        "margin_rating": 7.96,
+        "offense_epa_per_play": 0.033,
+        "defense_epa_allowed_per_play": -0.086
       },
       "starter": "T.Lawrence",
       "alt_qb": "Q.Ewers",
@@ -86,40 +86,16 @@
     },
     {
       "rank": 4,
-      "team": "CHI",
-      "name": "Chicago Bears",
-      "power": 6.29,
-      "record": "11-3",
-      "point_diff": 87,
-      "components": {
-        "results_margin": 4.85,
-        "offense": 0.76,
-        "quarterback": 0.59,
-        "injuries": 0.1
-      },
-      "ratings": {
-        "margin_rating": 6.21,
-        "offense_epa_per_play": 0.039,
-        "defense_epa_allowed_per_play": -0.031
-      },
-      "starter": "C.Williams",
-      "alt_qb": "C.Williams",
-      "starter_prob": 1.0,
-      "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
-    },
-    {
-      "rank": 5,
       "team": "KC",
       "name": "Kansas City Chiefs",
-      "power": 6.29,
+      "power": 6.54,
       "record": "9-5",
       "point_diff": 99,
       "components": {
-        "results_margin": 4.4,
+        "results_margin": 4.41,
         "offense": 1.28,
         "quarterback": 0.51,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
         "margin_rating": 5.64,
@@ -133,17 +109,17 @@
       "injury_starters_newly_lost": 0.0
     },
     {
-      "rank": 6,
+      "rank": 5,
       "team": "DET",
       "name": "Detroit Lions",
-      "power": 5.84,
+      "power": 6.09,
       "record": "11-3",
       "point_diff": 82,
       "components": {
         "results_margin": 3.68,
-        "offense": 1.71,
+        "offense": 1.72,
         "quarterback": 0.34,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
         "margin_rating": 4.72,
@@ -157,118 +133,70 @@
       "injury_starters_newly_lost": 0.0
     },
     {
+      "rank": 6,
+      "team": "CHI",
+      "name": "Chicago Bears",
+      "power": 4.99,
+      "record": "11-3",
+      "point_diff": 87,
+      "components": {
+        "results_margin": 4.86,
+        "offense": 0.77,
+        "quarterback": 0.59,
+        "injuries": -1.23
+      },
+      "ratings": {
+        "margin_rating": 6.22,
+        "offense_epa_per_play": 0.039,
+        "defense_epa_allowed_per_play": -0.03
+      },
+      "starter": "C.Williams",
+      "alt_qb": "C.Williams",
+      "starter_prob": 1.0,
+      "qb_note": "last game QB",
+      "injury_starters_newly_lost": 1.77
+    },
+    {
       "rank": 7,
       "team": "SEA",
       "name": "Seattle Seahawks",
-      "power": 5.44,
+      "power": 4.32,
       "record": "9-5",
       "point_diff": 107,
       "components": {
-        "results_margin": 4.74,
-        "offense": 0.04,
+        "results_margin": 4.75,
+        "offense": 0.05,
         "quarterback": 0.57,
-        "injuries": 0.1
+        "injuries": -1.04
       },
       "ratings": {
-        "margin_rating": 6.07,
+        "margin_rating": 6.08,
         "offense_epa_per_play": 0.002,
-        "defense_epa_allowed_per_play": -0.076
+        "defense_epa_allowed_per_play": -0.075
       },
       "starter": "S.Darnold",
       "alt_qb": "S.Darnold",
       "starter_prob": 1.0,
       "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
+      "injury_starters_newly_lost": 1.56
     },
     {
       "rank": 8,
-      "team": "CIN",
-      "name": "Cincinnati Bengals",
-      "power": 4.64,
-      "record": "9-5",
-      "point_diff": 61,
-      "components": {
-        "results_margin": 2.44,
-        "offense": 1.42,
-        "quarterback": 0.68,
-        "injuries": 0.1
-      },
-      "ratings": {
-        "margin_rating": 3.13,
-        "offense_epa_per_play": 0.073,
-        "defense_epa_allowed_per_play": 0.028
-      },
-      "starter": "J.Burrow",
-      "alt_qb": "J.Burrow",
-      "starter_prob": 1.0,
-      "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
-    },
-    {
-      "rank": 9,
-      "team": "MIN",
-      "name": "Minnesota Vikings",
-      "power": 3.69,
-      "record": "10-4",
-      "point_diff": 50,
-      "components": {
-        "results_margin": 3.4,
-        "offense": -1.18,
-        "quarterback": 1.38,
-        "injuries": 0.1
-      },
-      "ratings": {
-        "margin_rating": 4.35,
-        "offense_epa_per_play": -0.061,
-        "defense_epa_allowed_per_play": -0.083
-      },
-      "starter": "K.Cousins",
-      "alt_qb": "K.Cousins",
-      "starter_prob": 1.0,
-      "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
-    },
-    {
-      "rank": 10,
-      "team": "LA",
-      "name": "Los Angeles Rams",
-      "power": 3.47,
-      "record": "8-6",
-      "point_diff": 59,
-      "components": {
-        "results_margin": 2.45,
-        "offense": 0.59,
-        "quarterback": 0.33,
-        "injuries": 0.1
-      },
-      "ratings": {
-        "margin_rating": 3.14,
-        "offense_epa_per_play": 0.03,
-        "defense_epa_allowed_per_play": -0.061
-      },
-      "starter": "M.Stafford",
-      "alt_qb": "M.Stafford",
-      "starter_prob": 1.0,
-      "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
-    },
-    {
-      "rank": 11,
       "team": "CAR",
       "name": "Carolina Panthers",
-      "power": 3.4,
+      "power": 3.67,
       "record": "8-6",
       "point_diff": 32,
       "components": {
-        "results_margin": 1.51,
-        "offense": 1.49,
+        "results_margin": 1.52,
+        "offense": 1.5,
         "quarterback": 0.31,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
-        "margin_rating": 1.93,
-        "offense_epa_per_play": 0.076,
-        "defense_epa_allowed_per_play": 0.034
+        "margin_rating": 1.94,
+        "offense_epa_per_play": 0.077,
+        "defense_epa_allowed_per_play": 0.035
       },
       "starter": "B.Young",
       "alt_qb": "B.Young",
@@ -277,65 +205,161 @@
       "injury_starters_newly_lost": 0.0
     },
     {
-      "rank": 12,
+      "rank": 9,
+      "team": "CIN",
+      "name": "Cincinnati Bengals",
+      "power": 3.43,
+      "record": "9-5",
+      "point_diff": 61,
+      "components": {
+        "results_margin": 2.43,
+        "offense": 1.43,
+        "quarterback": 0.68,
+        "injuries": -1.1
+      },
+      "ratings": {
+        "margin_rating": 3.11,
+        "offense_epa_per_play": 0.073,
+        "defense_epa_allowed_per_play": 0.029
+      },
+      "starter": "J.Burrow",
+      "alt_qb": "J.Burrow",
+      "starter_prob": 1.0,
+      "qb_note": "last game QB",
+      "injury_starters_newly_lost": 1.62
+    },
+    {
+      "rank": 10,
       "team": "GB",
       "name": "Green Bay Packers",
-      "power": 2.82,
+      "power": 2.96,
       "record": "8-6",
       "point_diff": 23,
       "components": {
         "results_margin": 1.84,
         "offense": 0.48,
         "quarterback": 0.41,
-        "injuries": 0.1
+        "injuries": 0.23
       },
       "ratings": {
         "margin_rating": 2.36,
-        "offense_epa_per_play": 0.024,
+        "offense_epa_per_play": 0.025,
         "defense_epa_allowed_per_play": -0.027
       },
       "starter": "J.Love",
       "alt_qb": "J.Love",
       "starter_prob": 1.0,
       "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
+      "injury_starters_newly_lost": 0.13
+    },
+    {
+      "rank": 11,
+      "team": "LA",
+      "name": "Los Angeles Rams",
+      "power": 2.92,
+      "record": "8-6",
+      "point_diff": 59,
+      "components": {
+        "results_margin": 2.47,
+        "offense": 0.6,
+        "quarterback": 0.33,
+        "injuries": -0.47
+      },
+      "ratings": {
+        "margin_rating": 3.16,
+        "offense_epa_per_play": 0.031,
+        "defense_epa_allowed_per_play": -0.061
+      },
+      "starter": "M.Stafford",
+      "alt_qb": "M.Stafford",
+      "starter_prob": 1.0,
+      "qb_note": "last game QB",
+      "injury_starters_newly_lost": 0.91
+    },
+    {
+      "rank": 12,
+      "team": "MIN",
+      "name": "Minnesota Vikings",
+      "power": 2.76,
+      "record": "10-4",
+      "point_diff": 50,
+      "components": {
+        "results_margin": 3.4,
+        "offense": -1.18,
+        "quarterback": 1.38,
+        "injuries": -0.84
+      },
+      "ratings": {
+        "margin_rating": 4.35,
+        "offense_epa_per_play": -0.061,
+        "defense_epa_allowed_per_play": -0.082
+      },
+      "starter": "K.Cousins",
+      "alt_qb": "K.Cousins",
+      "starter_prob": 1.0,
+      "qb_note": "last game QB",
+      "injury_starters_newly_lost": 1.33
     },
     {
       "rank": 13,
       "team": "DEN",
       "name": "Denver Broncos",
-      "power": 2.61,
+      "power": 1.57,
       "record": "11-3",
       "point_diff": 38,
       "components": {
-        "results_margin": 2.24,
+        "results_margin": 2.25,
         "offense": -0.05,
         "quarterback": 0.32,
-        "injuries": 0.1
+        "injuries": -0.95
       },
       "ratings": {
-        "margin_rating": 2.87,
-        "offense_epa_per_play": -0.003,
+        "margin_rating": 2.88,
+        "offense_epa_per_play": -0.002,
         "defense_epa_allowed_per_play": -0.03
       },
       "starter": "B.Nix",
       "alt_qb": "B.Nix",
       "starter_prob": 1.0,
       "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
+      "injury_starters_newly_lost": 1.45
     },
     {
       "rank": 14,
+      "team": "HOU",
+      "name": "Houston Texans",
+      "power": 1.43,
+      "record": "6-9",
+      "point_diff": 32,
+      "components": {
+        "results_margin": 0.8,
+        "offense": -0.16,
+        "quarterback": 0.45,
+        "injuries": 0.35
+      },
+      "ratings": {
+        "margin_rating": 1.02,
+        "offense_epa_per_play": -0.008,
+        "defense_epa_allowed_per_play": -0.017
+      },
+      "starter": "C.Stroud",
+      "alt_qb": "C.Stroud",
+      "starter_prob": 1.0,
+      "qb_note": "played week 16; next report not out",
+      "injury_starters_newly_lost": 0.0
+    },
+    {
+      "rank": 15,
       "team": "NE",
       "name": "New England Patriots",
-      "power": 1.07,
+      "power": 1.32,
       "record": "8-6",
       "point_diff": 8,
       "components": {
         "results_margin": 2.09,
-        "offense": 0.29,
+        "offense": 0.3,
         "quarterback": -1.41,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
         "margin_rating": 2.68,
@@ -349,22 +373,22 @@
       "injury_starters_newly_lost": 0.0
     },
     {
-      "rank": 15,
+      "rank": 16,
       "team": "DAL",
       "name": "Dallas Cowboys",
-      "power": 0.43,
+      "power": 0.71,
       "record": "5-9",
       "point_diff": -9,
       "components": {
-        "results_margin": -1.58,
-        "offense": 1.54,
+        "results_margin": -1.57,
+        "offense": 1.57,
         "quarterback": 0.36,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
-        "margin_rating": -2.02,
-        "offense_epa_per_play": 0.079,
-        "defense_epa_allowed_per_play": 0.101
+        "margin_rating": -2.0,
+        "offense_epa_per_play": 0.081,
+        "defense_epa_allowed_per_play": 0.103
       },
       "starter": "D.Prescott",
       "alt_qb": "D.Prescott",
@@ -373,20 +397,20 @@
       "injury_starters_newly_lost": 0.0
     },
     {
-      "rank": 16,
+      "rank": 17,
       "team": "TB",
       "name": "Tampa Bay Buccaneers",
-      "power": -0.06,
+      "power": 0.19,
       "record": "5-9",
       "point_diff": -7,
       "components": {
         "results_margin": -0.25,
         "offense": -0.92,
         "quarterback": 1.01,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
-        "margin_rating": -0.31,
+        "margin_rating": -0.32,
         "offense_epa_per_play": -0.047,
         "defense_epa_allowed_per_play": -0.044
       },
@@ -397,41 +421,17 @@
       "injury_starters_newly_lost": 0.0
     },
     {
-      "rank": 17,
-      "team": "HOU",
-      "name": "Houston Texans",
-      "power": -0.14,
-      "record": "5-9",
-      "point_diff": 28,
-      "components": {
-        "results_margin": 0.95,
-        "offense": -0.04,
-        "quarterback": 0.45,
-        "injuries": -1.5
-      },
-      "ratings": {
-        "margin_rating": 1.22,
-        "offense_epa_per_play": -0.002,
-        "defense_epa_allowed_per_play": -0.008
-      },
-      "starter": "C.Stroud",
-      "alt_qb": "C.Stroud",
-      "starter_prob": 1.0,
-      "qb_note": "last game QB",
-      "injury_starters_newly_lost": 1.79
-    },
-    {
       "rank": 18,
       "team": "NYJ",
       "name": "New York Jets",
-      "power": -1.1,
+      "power": -0.84,
       "record": "5-9",
       "point_diff": -27,
       "components": {
         "results_margin": -1.78,
         "offense": -0.35,
         "quarterback": 0.94,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
         "margin_rating": -2.28,
@@ -448,19 +448,19 @@
       "rank": 19,
       "team": "NYG",
       "name": "New York Giants",
-      "power": -2.05,
+      "power": -1.79,
       "record": "8-5-1",
       "point_diff": -14,
       "components": {
         "results_margin": -1.48,
-        "offense": -0.06,
+        "offense": -0.04,
         "quarterback": -0.61,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
         "margin_rating": -1.89,
-        "offense_epa_per_play": -0.003,
-        "defense_epa_allowed_per_play": 0.011
+        "offense_epa_per_play": -0.002,
+        "defense_epa_allowed_per_play": 0.012
       },
       "starter": "J.McCarthy",
       "alt_qb": "J.McCarthy",
@@ -470,45 +470,21 @@
     },
     {
       "rank": 20,
-      "team": "WAS",
-      "name": "Washington Commanders",
-      "power": -2.16,
-      "record": "6-7-1",
-      "point_diff": -20,
-      "components": {
-        "results_margin": -2.21,
-        "offense": -0.45,
-        "quarterback": 0.4,
-        "injuries": 0.1
-      },
-      "ratings": {
-        "margin_rating": -2.83,
-        "offense_epa_per_play": -0.023,
-        "defense_epa_allowed_per_play": 0.009
-      },
-      "starter": "J.Daniels",
-      "alt_qb": "J.Daniels",
-      "starter_prob": 1.0,
-      "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
-    },
-    {
-      "rank": 21,
       "team": "PIT",
       "name": "Pittsburgh Steelers",
-      "power": -2.26,
+      "power": -2.0,
       "record": "8-5-1",
       "point_diff": 20,
       "components": {
         "results_margin": 0.66,
-        "offense": -0.88,
+        "offense": -0.86,
         "quarterback": -2.14,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
-        "margin_rating": 0.85,
-        "offense_epa_per_play": -0.045,
-        "defense_epa_allowed_per_play": -0.041
+        "margin_rating": 0.84,
+        "offense_epa_per_play": -0.044,
+        "defense_epa_allowed_per_play": -0.04
       },
       "starter": "M.Rudolph",
       "alt_qb": "M.Rudolph",
@@ -517,17 +493,17 @@
       "injury_starters_newly_lost": 0.0
     },
     {
-      "rank": 22,
+      "rank": 21,
       "team": "ATL",
       "name": "Atlanta Falcons",
-      "power": -2.93,
+      "power": -2.68,
       "record": "4-10",
       "point_diff": -92,
       "components": {
         "results_margin": -3.26,
-        "offense": -1.1,
+        "offense": -1.09,
         "quarterback": 1.32,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
         "margin_rating": -4.17,
@@ -541,22 +517,22 @@
       "injury_starters_newly_lost": 0.0
     },
     {
-      "rank": 23,
+      "rank": 22,
       "team": "BAL",
       "name": "Baltimore Ravens",
-      "power": -3.03,
+      "power": -2.79,
       "record": "4-9-1",
       "point_diff": -56,
       "components": {
-        "results_margin": -3.02,
-        "offense": -0.49,
+        "results_margin": -3.03,
+        "offense": -0.48,
         "quarterback": 0.38,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
-        "margin_rating": -3.87,
+        "margin_rating": -3.88,
         "offense_epa_per_play": -0.025,
-        "defense_epa_allowed_per_play": 0.005
+        "defense_epa_allowed_per_play": 0.006
       },
       "starter": "J.Brissett",
       "alt_qb": "J.Brissett",
@@ -565,17 +541,17 @@
       "injury_starters_newly_lost": 0.0
     },
     {
-      "rank": 24,
+      "rank": 23,
       "team": "NO",
       "name": "New Orleans Saints",
-      "power": -3.08,
+      "power": -2.83,
       "record": "4-10",
       "point_diff": -70,
       "components": {
         "results_margin": -2.93,
         "offense": -0.65,
         "quarterback": 0.4,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
         "margin_rating": -3.76,
@@ -589,21 +565,21 @@
       "injury_starters_newly_lost": 0.0
     },
     {
-      "rank": 25,
+      "rank": 24,
       "team": "CLE",
       "name": "Cleveland Browns",
-      "power": -3.3,
+      "power": -3.05,
       "record": "8-6",
       "point_diff": -12,
       "components": {
-        "results_margin": -1.13,
-        "offense": -0.6,
+        "results_margin": -1.14,
+        "offense": -0.58,
         "quarterback": -1.67,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
-        "margin_rating": -1.45,
-        "offense_epa_per_play": -0.031,
+        "margin_rating": -1.46,
+        "offense_epa_per_play": -0.03,
         "defense_epa_allowed_per_play": -0.01
       },
       "starter": "S.Sanders",
@@ -613,17 +589,41 @@
       "injury_starters_newly_lost": 0.0
     },
     {
+      "rank": 25,
+      "team": "WAS",
+      "name": "Washington Commanders",
+      "power": -3.29,
+      "record": "6-7-1",
+      "point_diff": -20,
+      "components": {
+        "results_margin": -2.2,
+        "offense": -0.42,
+        "quarterback": 0.4,
+        "injuries": -1.06
+      },
+      "ratings": {
+        "margin_rating": -2.82,
+        "offense_epa_per_play": -0.022,
+        "defense_epa_allowed_per_play": 0.01
+      },
+      "starter": "J.Daniels",
+      "alt_qb": "J.Daniels",
+      "starter_prob": 1.0,
+      "qb_note": "last game QB",
+      "injury_starters_newly_lost": 1.58
+    },
+    {
       "rank": 26,
       "team": "LV",
       "name": "Las Vegas Raiders",
-      "power": -5.33,
+      "power": -5.07,
       "record": "5-9",
       "point_diff": -73,
       "components": {
         "results_margin": -3.02,
-        "offense": -0.06,
+        "offense": -0.05,
         "quarterback": -2.34,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
         "margin_rating": -3.87,
@@ -640,19 +640,19 @@
       "rank": 27,
       "team": "TEN",
       "name": "Tennessee Titans",
-      "power": -5.51,
+      "power": -5.25,
       "record": "3-11",
       "point_diff": -104,
       "components": {
-        "results_margin": -5.42,
-        "offense": -0.51,
+        "results_margin": -5.43,
+        "offense": -0.49,
         "quarterback": 0.32,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
-        "margin_rating": -6.94,
-        "offense_epa_per_play": -0.026,
-        "defense_epa_allowed_per_play": 0.078
+        "margin_rating": -6.95,
+        "offense_epa_per_play": -0.025,
+        "defense_epa_allowed_per_play": 0.079
       },
       "starter": "C.Ward",
       "alt_qb": "C.Ward",
@@ -664,17 +664,17 @@
       "rank": 28,
       "team": "LAC",
       "name": "Los Angeles Chargers",
-      "power": -6.06,
+      "power": -5.8,
       "record": "2-12",
       "point_diff": -118,
       "components": {
         "results_margin": -5.06,
-        "offense": -1.8,
+        "offense": -1.79,
         "quarterback": 0.71,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
-        "margin_rating": -6.47,
+        "margin_rating": -6.48,
         "offense_epa_per_play": -0.092,
         "defense_epa_allowed_per_play": 0.022
       },
@@ -686,40 +686,16 @@
     },
     {
       "rank": 29,
-      "team": "IND",
-      "name": "Indianapolis Colts",
-      "power": -6.97,
-      "record": "4-10",
-      "point_diff": -69,
-      "components": {
-        "results_margin": -4.17,
-        "offense": -1.56,
-        "quarterback": -1.34,
-        "injuries": 0.1
-      },
-      "ratings": {
-        "margin_rating": -5.34,
-        "offense_epa_per_play": -0.08,
-        "defense_epa_allowed_per_play": 0.019
-      },
-      "starter": "A.Richardson",
-      "alt_qb": "A.Richardson",
-      "starter_prob": 1.0,
-      "qb_note": "last game QB",
-      "injury_starters_newly_lost": 0.0
-    },
-    {
-      "rank": 30,
       "team": "MIA",
       "name": "Miami Dolphins",
-      "power": -7.51,
+      "power": -7.25,
       "record": "1-13",
       "point_diff": -162,
       "components": {
         "results_margin": -6.15,
         "offense": -1.46,
         "quarterback": 0.01,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
         "margin_rating": -7.87,
@@ -733,46 +709,70 @@
       "injury_starters_newly_lost": 0.0
     },
     {
+      "rank": 30,
+      "team": "IND",
+      "name": "Indianapolis Colts",
+      "power": -7.71,
+      "record": "4-10",
+      "point_diff": -69,
+      "components": {
+        "results_margin": -4.18,
+        "offense": -1.53,
+        "quarterback": -1.34,
+        "injuries": -0.66
+      },
+      "ratings": {
+        "margin_rating": -5.35,
+        "offense_epa_per_play": -0.079,
+        "defense_epa_allowed_per_play": 0.02
+      },
+      "starter": "A.Richardson",
+      "alt_qb": "A.Richardson",
+      "starter_prob": 1.0,
+      "qb_note": "last game QB",
+      "injury_starters_newly_lost": 1.12
+    },
+    {
       "rank": 31,
       "team": "PHI",
       "name": "Philadelphia Eagles",
-      "power": -9.73,
-      "record": "4-10",
-      "point_diff": -105,
+      "power": -8.02,
+      "record": "4-11",
+      "point_diff": -109,
       "components": {
-        "results_margin": -5.54,
-        "offense": -1.59,
+        "results_margin": -5.39,
+        "offense": -1.76,
         "quarterback": -1.22,
-        "injuries": -1.38
+        "injuries": 0.35
       },
       "ratings": {
-        "margin_rating": -7.09,
-        "offense_epa_per_play": -0.082,
-        "defense_epa_allowed_per_play": 0.051
+        "margin_rating": -6.9,
+        "offense_epa_per_play": -0.09,
+        "defense_epa_allowed_per_play": 0.045
       },
       "starter": "T.McKee",
       "alt_qb": "T.McKee",
       "starter_prob": 1.0,
-      "qb_note": "last game QB is Out",
-      "injury_starters_newly_lost": 1.65
+      "qb_note": "played week 16; next report not out",
+      "injury_starters_newly_lost": 0.0
     },
     {
       "rank": 32,
       "team": "ARI",
       "name": "Arizona Cardinals",
-      "power": -9.98,
+      "power": -9.71,
       "record": "4-10",
       "point_diff": -162,
       "components": {
-        "results_margin": -7.06,
-        "offense": -1.02,
+        "results_margin": -7.05,
+        "offense": -1.01,
         "quarterback": -2.0,
-        "injuries": 0.1
+        "injuries": 0.35
       },
       "ratings": {
-        "margin_rating": -9.04,
+        "margin_rating": -9.02,
         "offense_epa_per_play": -0.052,
-        "defense_epa_allowed_per_play": 0.052
+        "defense_epa_allowed_per_play": 0.053
       },
       "starter": "C.Beck",
       "alt_qb": "C.Beck",
