@@ -1,33 +1,33 @@
 team,rank,pd,o,e,qb_exp,qb_qual,inj_new_loss,power,starter,alt_qb,p_starter,qb_note,record,pt_diff
-SF,1,8.361,0.137,-0.029,-0.004,0.025,0.0,10.227,B.Purdy,B.Purdy,1.0,last game QB,13-1,148
-BUF,2,7.714,0.097,0.005,0.004,0.001,0.917,7.796,J.Allen,J.Allen,1.0,last game QB,12-2,115
-JAX,3,7.962,0.033,-0.086,-0.063,-0.002,0.0,7.151,T.Lawrence,Q.Ewers,0.848,established QB cleared after missing time,10-4,143
-KC,4,5.64,0.066,-0.059,0.023,0.005,0.0,6.542,P.Mahomes,P.Mahomes,1.0,last game QB,9-5,99
-DET,5,4.716,0.088,0.027,0.005,0.001,0.0,6.089,J.Goff,J.Goff,1.0,last game QB,11-3,82
-CHI,6,6.219,0.039,-0.03,0.041,0.004,1.765,4.988,C.Williams,C.Williams,1.0,last game QB,11-3,87
-SEA,7,6.083,0.002,-0.075,0.052,-0.001,1.555,4.325,S.Darnold,S.Darnold,1.0,last game QB,9-5,107
-CAR,8,1.942,0.077,0.035,0.001,-0.0,0.0,3.671,B.Young,B.Young,1.0,last game QB,8-6,32
-CIN,9,3.114,0.073,0.029,0.029,0.014,1.623,3.435,J.Burrow,J.Burrow,1.0,last game QB,9-5,61
-GB,10,2.358,0.025,-0.027,0.011,0.003,0.135,2.956,J.Love,J.Love,1.0,last game QB,8-6,23
-LA,11,3.156,0.031,-0.061,0.004,0.0,0.912,2.924,M.Stafford,M.Stafford,1.0,last game QB,8-6,59
-MIN,12,4.35,-0.061,-0.082,0.133,0.024,1.332,2.759,K.Cousins,K.Cousins,1.0,last game QB,10-4,50
-DEN,13,2.876,-0.002,-0.03,0.002,0.0,1.447,1.571,B.Nix,B.Nix,1.0,last game QB,11-3,38
-HOU,14,1.023,-0.008,-0.017,0.011,0.005,0.0,1.429,C.Stroud,C.Stroud,1.0,played week 16; next report not out,6-9,32
-NE,15,2.68,0.015,-0.009,-0.158,-0.057,0.0,1.325,T.DeVito,T.DeVito,1.0,last game QB,8-6,8
-DAL,16,-2.003,0.081,0.103,0.007,0.001,0.0,0.714,D.Prescott,D.Prescott,1.0,last game QB,5-9,-9
-TB,17,-0.317,-0.047,-0.044,0.125,0.003,0.0,0.188,B.Mayfield,B.Mayfield,1.0,last game QB,5-9,-7
-NYJ,18,-2.283,-0.018,0.013,0.094,0.009,0.0,-0.842,G.Smith,G.Smith,1.0,last game QB,5-9,-27
-NYG,19,-1.894,-0.002,0.012,-0.131,-0.015,0.0,-1.786,J.McCarthy,J.McCarthy,1.0,last game QB,8-5-1,-14
-PIT,20,0.842,-0.044,-0.04,-0.303,-0.054,0.0,-2.0,M.Rudolph,M.Rudolph,1.0,last game QB,8-5-1,20
-ATL,21,-4.169,-0.056,0.007,0.233,-0.014,0.0,-2.683,A.Dalton,A.Dalton,1.0,last game QB,4-10,-92
-BAL,22,-3.881,-0.025,0.006,0.132,-0.04,0.0,-2.786,J.Brissett,J.Brissett,1.0,last game QB,4-9-1,-56
-NO,23,-3.757,-0.033,0.02,0.006,0.004,0.0,-2.833,T.Shough,S.Rattler,0.848,established QB cleared after missing time,4-10,-70
-CLE,24,-1.462,-0.03,-0.01,-0.293,-0.028,0.0,-3.049,S.Sanders,S.Sanders,1.0,last game QB,8-6,-12
-WAS,25,-2.821,-0.022,0.01,-0.001,0.006,1.58,-3.288,J.Daniels,J.Daniels,1.0,last game QB,6-7-1,-20
-LV,26,-3.872,-0.003,0.074,-0.447,-0.018,0.0,-5.074,F.Mendoza,F.Mendoza,1.0,last game QB,5-9,-73
-TEN,27,-6.948,-0.025,0.079,0.003,-0.0,0.0,-5.253,C.Ward,C.Ward,1.0,last game QB,3-11,-104
-LAC,28,-6.482,-0.092,0.022,0.064,0.004,0.0,-5.799,J.Herbert,J.Herbert,1.0,last game QB,2-12,-118
-MIA,29,-7.873,-0.075,0.037,-0.03,-0.009,0.0,-7.254,M.Willis,M.Willis,1.0,last game QB,1-13,-162
-IND,30,-5.352,-0.079,0.02,-0.354,0.015,1.125,-7.708,A.Richardson,A.Richardson,1.0,last game QB,4-10,-69
-PHI,31,-6.902,-0.09,0.045,-0.243,-0.016,0.0,-8.024,T.McKee,T.McKee,1.0,played week 16; next report not out,4-11,-109
-ARI,32,-9.02,-0.052,0.053,-0.489,0.018,0.0,-9.712,C.Beck,C.Beck,1.0,last game QB,4-10,-162
+BUF,1,7.71,0.1,0.005,0.004,0.001,0.0,8.997,J.Allen,J.Allen,1.0,played week 16; next report not out,13-2,119
+SF,2,8.361,0.137,-0.029,-0.004,0.025,2.402,8.397,B.Purdy,B.Purdy,1.0,last game QB,13-1,148
+JAX,3,7.952,0.033,-0.086,-0.063,-0.002,0.786,6.759,T.Lawrence,Q.Ewers,0.848,established QB cleared after missing time,10-4,143
+CHI,4,6.083,0.038,-0.029,0.041,0.004,0.0,6.748,C.Williams,C.Williams,1.0,played week 16; next report not out,12-3,89
+DET,5,4.717,0.088,0.027,0.005,0.001,0.0,6.413,J.Goff,J.Goff,1.0,last game QB,11-3,82
+SEA,6,6.252,0.006,-0.078,0.052,-0.001,0.0,6.243,S.Darnold,S.Darnold,1.0,played week 16; next report not out,10-5,114
+KC,7,5.64,0.065,-0.059,0.023,0.005,1.129,5.845,P.Mahomes,P.Mahomes,1.0,last game QB,9-5,99
+LA,8,2.987,0.028,-0.056,0.004,0.0,0.0,3.869,M.Stafford,M.Stafford,1.0,played week 16; next report not out,8-7,52
+CIN,9,3.113,0.073,0.029,0.029,0.014,1.623,3.756,J.Burrow,J.Burrow,1.0,last game QB,9-5,61
+GB,10,2.497,0.026,-0.029,0.011,0.003,0.0,3.531,J.Love,J.Love,1.0,played week 16; next report not out,8-7,21
+DEN,11,2.872,-0.003,-0.026,0.002,0.0,0.0,3.18,B.Nix,B.Nix,1.0,played week 16; next report not out,11-4,34
+MIN,12,4.359,-0.06,-0.083,0.133,0.024,1.332,3.091,K.Cousins,K.Cousins,1.0,last game QB,10-4,50
+CAR,13,1.942,0.077,0.035,0.001,-0.0,1.036,3.064,B.Young,B.Young,1.0,last game QB,8-6,32
+HOU,14,1.021,-0.009,-0.017,0.011,0.005,0.0,1.748,C.Stroud,C.Stroud,1.0,played week 16; next report not out,6-9,32
+NE,15,2.691,0.015,-0.01,-0.158,-0.057,0.878,0.876,T.DeVito,T.DeVito,1.0,last game QB Questionable (limited practice),8-6,8
+DAL,16,-1.996,0.081,0.102,0.007,0.001,0.354,0.726,D.Prescott,D.Prescott,1.0,last game QB,5-9,-9
+PIT,17,0.841,-0.045,-0.04,0.082,0.015,1.38,0.193,A.Rodgers,A.Rodgers,1.0,last game QB is Out,8-5-1,20
+TB,18,-0.316,-0.047,-0.044,0.125,0.003,0.374,0.178,B.Mayfield,B.Mayfield,1.0,last game QB,5-9,-7
+NYJ,19,-2.283,-0.018,0.013,0.094,0.009,0.697,-1.144,G.Smith,G.Smith,1.0,last game QB,5-9,-27
+NYG,20,-1.895,-0.002,0.012,-0.131,-0.015,0.0,-1.468,J.McCarthy,J.McCarthy,1.0,last game QB,8-5-1,-14
+WAS,21,-2.823,-0.022,0.01,-0.001,0.006,1.58,-2.97,J.Daniels,J.Daniels,1.0,last game QB,6-7-1,-20
+NO,22,-3.756,-0.033,0.02,-0.041,-0.034,0.316,-3.622,S.Rattler,S.Rattler,1.0,last game QB,4-10,-70
+BAL,23,-3.882,-0.025,0.006,0.132,-0.04,1.372,-3.69,J.Brissett,J.Brissett,1.0,last game QB,4-9-1,-56
+ATL,24,-4.168,-0.056,0.007,0.233,-0.014,1.906,-4.06,A.Dalton,A.Dalton,1.0,last game QB,4-10,-92
+CLE,25,-1.463,-0.03,-0.01,-0.293,-0.028,1.592,-4.15,S.Sanders,S.Sanders,1.0,last game QB,8-6,-12
+TEN,26,-6.95,-0.025,0.079,0.003,-0.0,1.385,-6.17,C.Ward,C.Ward,1.0,last game QB,3-11,-104
+LAC,27,-6.482,-0.092,0.022,0.064,0.004,1.018,-6.39,J.Herbert,J.Herbert,1.0,last game QB,2-12,-118
+LV,28,-3.872,-0.003,0.074,-0.447,-0.018,2.061,-6.601,F.Mendoza,F.Mendoza,1.0,last game QB,5-9,-73
+IND,29,-5.353,-0.079,0.02,-0.354,0.015,0.776,-7.076,A.Richardson,A.Richardson,1.0,last game QB,4-10,-69
+PHI,30,-6.91,-0.09,0.045,-0.243,-0.016,0.0,-7.712,T.McKee,T.McKee,1.0,played week 16; next report not out,4-11,-109
+MIA,31,-7.872,-0.075,0.037,-0.03,-0.009,1.861,-8.595,M.Willis,M.Willis,1.0,last game QB,1-13,-162
+ARI,32,-9.02,-0.052,0.053,-0.489,0.018,0.635,-9.965,C.Beck,C.Beck,1.0,last game QB,4-10,-162
